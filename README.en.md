@@ -67,13 +67,13 @@ Track order status and confirmations from both parties. Check the numeric user I
 
 Verify group details and display official contacts. Compare the displayed group card with the registered group ID and contact details. For new-member challenges, choose the Group Moderation Bot instead.
 
-[Setup notes](guides/telegram-group-verification-bot.md) · [Product](https://krgbot.com/intl/en/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-verification_en) · [Full guide](https://krgbot.com/bots/groupguard/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-verification_en) · [User guide](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/en.md)
+[Setup notes](guides/telegram-group-verification-bot.md) · [Product](https://krgbot.com/intl/en/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-verification_en) · [Full guide](https://krgbot.com/bots/groupguard/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-verification_en) · [User guide](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/en.md)
 
 ### Digital Delivery Bot
 
 Manage a storefront and deliver digital goods. Compare the storefront with the merchant dashboard from a buyer account. Check stock, price and delivery method. Previewing an item does not test payment or delivery.
 
-[Setup notes](guides/telegram-digital-delivery-bot.md) · [Product](https://krgbot.com/intl/en/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=digital-delivery_en) · [Full guide](https://krgbot.com/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=digital-delivery_en) · [User guide](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/en.md)
+[Setup notes](guides/telegram-digital-delivery-bot.md) · [Product](https://krgbot.com/intl/en/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=digital-delivery_en) · [Full guide](https://krgbot.com/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=digital-delivery_en) · [User guide](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/en.md)
 
 Never post a bot token, management key, customer data or inventory codes on GitHub. This repository contains user documentation only.
 

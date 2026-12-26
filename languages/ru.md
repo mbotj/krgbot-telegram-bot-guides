@@ -74,7 +74,7 @@
 
 Управление разрешениями групп, ключевыми словами, приветствиями, общими настройками и открытием и закрытием сессий на Telegram и в Интернете. Доступ зависит от разрешений владельца и администратора.
 
-[Руководство](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/ru.md)
+[Руководство](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/ru.md)
 
 Установка точного или частичного соответствия ключевых слов, множественных ответов, допустимых ролей и статуса активации.
 
@@ -82,7 +82,7 @@
 
 Выбирайте в Telegram и платите в браузере. Управляйте категориями, выдачей и запасами.
 
-[Руководство](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/ru.md)
+[Руководство](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/ru.md)
 
 Для каждого магазина нужен отдельный бот.
 

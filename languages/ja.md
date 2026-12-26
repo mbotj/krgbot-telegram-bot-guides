@@ -74,7 +74,7 @@ Telegram グループのための入会チェック、歓迎メッセージ、�
 
 Telegram とウェブ上でグループの権限、キーワード、挨拶、共有プリセット、セッションの開閉を管理します。アクセスは所有者と管理者の権限に依存します。
 
-[操作ガイド](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/ja.md)
+[操作ガイド](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/ja.md)
 
 キーワードの完全または部分的な一致、複数回答、有効な役割、活性化状態を設定します。
 
@@ -82,7 +82,7 @@ Telegram とウェブ上でグループの権限、キーワード、挨拶、�
 
 Telegram で商品を選び、ブラウザで決済します。 分類、納品方法、在庫を管理します。
 
-[操作ガイド](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/ja.md)
+[操作ガイド](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/ja.md)
 
 店舗ごとに専用ボットを使います。
 

@@ -74,7 +74,7 @@
 
 จัดการสิทธิ์ในการเข้าใช้กลุ่ม, คำค้น, คำอวยพร, ตั้งค่าก่อนใช้งานร่วมกัน และเปิดและปิดวาระงานบน Telegram และเว็บ การเข้าถึงขึ้นอยู่กับสิทธิ์ของเจ้าของและผู้ดูแลระบบ
 
-[คู่มือการใช้งาน](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/th.md)
+[คู่มือการใช้งาน](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/th.md)
 
 ตั้งค่าการค้นหาคำหลักที่ตรงกันหรือไม่ตรงกัน, คำตอบหลายตัว, บทบาทที่เหมาะสมและสถานะการทำงาน
 
@@ -82,7 +82,7 @@
 
 เลือกสินค้าใน Telegram และจ่ายผ่านเบราว์เซอร์ จัดการหมวดหมู่ การส่งมอบ และสต็อก
 
-[คู่มือการใช้งาน](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/th.md)
+[คู่มือการใช้งาน](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/th.md)
 
 ใช้บอตแยกสำหรับแต่ละร้าน
 

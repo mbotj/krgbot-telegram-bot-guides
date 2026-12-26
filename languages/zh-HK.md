@@ -74,7 +74,7 @@
 
 在 Telegram 與獨立 Web 工作台管理群權限、關鍵字、歡迎消息、共享預設及上下課，按所有者和授權管理員範圍操作。
 
-[操作指南](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/zh-HK.md)
+[操作指南](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/zh-HK.md)
 
 關鍵字回覆：精確或模糊匹配、多條回覆、觸發身份和啓停設置。
 
@@ -82,7 +82,7 @@
 
 在 Telegram 瀏覽並於瀏覽器結帳。 管理分類、交付方式和庫存。
 
-[操作指南](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/zh-HK.md)
+[操作指南](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/zh-HK.md)
 
 每家商店使用獨立機械人。
 

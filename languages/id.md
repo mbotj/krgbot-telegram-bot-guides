@@ -74,7 +74,7 @@ Tetapkan nomor kelompok, mata uang, metode penyelesaian, batas dan status aktiva
 
 Kelola izin grup, kata kunci, pesan sambutan, prasetel bersama, serta pembukaan dan penutupan sesi di Telegram dan dasbor web. Akses tergantung pada pemilik dan izin administrator.
 
-[Panduan penggunaan](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/id.md)
+[Panduan penggunaan](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/id.md)
 
 Tetapkan kata kunci yang cocok secara akurat atau sebagian, beberapa jawaban, peran yang layak dan status aktivasi.
 
@@ -82,7 +82,7 @@ Tetapkan kata kunci yang cocok secara akurat atau sebagian, beberapa jawaban, pe
 
 Pilih di Telegram dan bayar di peramban. Kelola kategori, pengiriman dan stok.
 
-[Panduan penggunaan](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/id.md)
+[Panduan penggunaan](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/id.md)
 
 Gunakan bot terpisah untuk tiap toko.
 

@@ -74,7 +74,7 @@ Telegram에서 공급 및 수요 광고를 제출합니다. 온라인으로 템�
 
 Telegram 및 웹에서 그룹 권한, 키워드, 인사말, 공유 사전 설정 및 세션 개시 및 종료를 관리합니다. 액세스는 소유자 및 관리자 권한에 따라 달라집니다.
 
-[사용 가이드](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/ko.md)
+[사용 가이드](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/ko.md)
 
 정확한 또는 부분적인 키워드 일치, 여러 답변, 적격 역할 및 활성화 상태를 설정합니다.
 
@@ -82,7 +82,7 @@ Telegram 및 웹에서 그룹 권한, 키워드, 인사말, 공유 사전 설정
 
 Telegram에서 둘러보고 브라우저로 결제합니다. 분류, 전달 방식, 재고를 관리합니다.
 
-[사용 가이드](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/ko.md)
+[사용 가이드](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/ko.md)
 
 매장마다 전용 봇을 사용합니다.
 

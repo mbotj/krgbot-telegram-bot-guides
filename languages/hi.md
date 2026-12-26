@@ -74,7 +74,7 @@ Telegram में आपूर्ति और मांग विज्ञा�
 
 समूह अनुमतियाँ, कीवर्ड, अभिवादन, साझा पूर्वनिर्धारित और Telegram और वेब पर सत्र खोलने और बंद करने का प्रबंधन करें. पहुँच मालिक और व्यवस्थापकों की अनुमतियों पर निर्भर है।
 
-[उपयोग गाइड](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/hi.md)
+[उपयोग गाइड](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/hi.md)
 
 सटीक या आंशिक कीवर्ड मेल, बहु उत्तर, योग्य भूमिकाएँ तथा सक्रियण स्थिति सेट करें.
 
@@ -82,7 +82,7 @@ Telegram में आपूर्ति और मांग विज्ञा�
 
 Telegram पर देखें और ब्राउज़र में भुगतान करें। श्रेणियाँ, डिलीवरी और स्टॉक संभालें।
 
-[उपयोग गाइड](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/hi.md)
+[उपयोग गाइड](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/hi.md)
 
 हर दुकान के लिए अलग बॉट रखें।
 

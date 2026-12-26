@@ -74,7 +74,7 @@ Quản lý giới hạn báo cáo, nhân viên và đơn hàng theo nhóm. Xem t
 
 Quản lý quyền truy cập nhóm, từ khóa, lời chào, cài đặt sẵn chia sẻ và mở và đóng phiên trên Telegram và web. Truy cập phụ thuộc vào quyền của chủ sở hữu và quản trị.
 
-[Hướng dẫn sử dụng](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/vi.md)
+[Hướng dẫn sử dụng](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/vi.md)
 
 Chọn sự khớp chính xác hoặc một phần từ khóa, nhiều câu trả lời, vai trò phù hợp và trạng thái kích hoạt.
 
@@ -82,7 +82,7 @@ Chọn sự khớp chính xác hoặc một phần từ khóa, nhiều câu tr�
 
 Xem hàng trên Telegram và thanh toán trong trình duyệt. Quản lý danh mục, giao hàng và tồn kho.
 
-[Hướng dẫn sử dụng](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/vi.md)
+[Hướng dẫn sử dụng](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/vi.md)
 
 Dùng bot riêng cho từng cửa hàng.
 

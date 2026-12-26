@@ -74,7 +74,7 @@ Grup numarası, para birimi, ödeme yöntemi, limit ve etkinleştirme durumunu a
 
 Telegram ve web'de grup izinleri, anahtar kelimeler, selamlamalar, paylaşılan önayarlamalar ve oturum açma ve kapatma yönetin. Erişim sahibi ve yönetici izinlerine bağlıdır.
 
-[Kullanım kılavuzu](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/tr.md)
+[Kullanım kılavuzu](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/tr.md)
 
 Kesin veya kısmi anahtar kelime eşleşmesi, çoklu cevaplar, uygun roller ve etkinleştirme durumunu ayarlayabilirsiniz.
 
@@ -82,7 +82,7 @@ Kesin veya kısmi anahtar kelime eşleşmesi, çoklu cevaplar, uygun roller ve e
 
 Telegram’da inceleyin ve tarayıcıda ödeyin. Kategori, teslimat ve stok yönetimi.
 
-[Kullanım kılavuzu](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/tr.md)
+[Kullanım kılavuzu](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/tr.md)
 
 Her mağaza için ayrı bot kullanın.
 

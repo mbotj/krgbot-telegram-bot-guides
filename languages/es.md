@@ -74,7 +74,7 @@ Establezca el número de grupo, la moneda, el método de liquidación, el límit
 
 Gestiona permisos de grupo, palabras clave, saludos, presets compartidos y apertura y cierre de sesiones en Telegram y la web. El acceso depende de los permisos del propietario y del administrador.
 
-[Guía de uso](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/es.md)
+[Guía de uso](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/es.md)
 
 Establezca coincidencia de palabras clave exacta o parcial, múltiples respuestas, roles elegibles y estado de activación.
 
@@ -82,7 +82,7 @@ Establezca coincidencia de palabras clave exacta o parcial, múltiples respuesta
 
 Consulta productos en Telegram y paga en el navegador. Gestiona categorías, entregas y existencias.
 
-[Guía de uso](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/es.md)
+[Guía de uso](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/es.md)
 
 Usa un bot distinto para cada tienda.
 

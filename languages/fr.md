@@ -74,7 +74,7 @@ Définissez le numéro de groupe, la devise, la méthode de règlement, la limit
 
 Gérez les autorisations de groupe, les mots-clés, les salutations, les préréglages partagés et l'ouverture et la fermeture de session sur Telegram et le Web. L'accès dépend des autorisations du propriétaire et de l'administrateur.
 
-[Guide d’utilisation](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/fr.md)
+[Guide d’utilisation](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/fr.md)
 
 Définissez la correspondance exacte ou partielle des mots-clés, les réponses multiples, les rôles éligibles et le statut d'activation.
 
@@ -82,7 +82,7 @@ Définissez la correspondance exacte ou partielle des mots-clés, les réponses 
 
 Consultez les produits dans Telegram et payez dans le navigateur. Gérez les catégories, les livraisons et les stocks.
 
-[Guide d’utilisation](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/fr.md)
+[Guide d’utilisation](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/fr.md)
 
 Utilisez un bot par boutique.
 

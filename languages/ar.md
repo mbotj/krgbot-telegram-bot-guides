@@ -74,7 +74,7 @@
 
 إدارة تصاريح المجموعة، والكلمات الرئيسية، والتحية، والترتيبات المسبقة المشتركة وفتح الجلسة وإغلاقها على Telegram والشبكة. ويتوقف الوصول إلى هذه البرامج على أذون المالك والمدير.
 
-[دليل الاستخدام](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/ar.md)
+[دليل الاستخدام](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/ar.md)
 
 تحديد المطابقة الدقيقة أو الجزئية للكلمات الرئيسية، والردود المتعددة، والأدوار المؤهلة وحالة التنشيط.
 
@@ -82,7 +82,7 @@
 
 تصفح في Telegram وادفع في المتصفح. أدر الفئات والتسليم والمخزون.
 
-[دليل الاستخدام](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/ar.md)
+[دليل الاستخدام](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/ar.md)
 
 استخدم بوتًا مستقلًا لكل متجر.
 
