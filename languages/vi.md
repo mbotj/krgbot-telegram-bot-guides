@@ -18,11 +18,15 @@ Hỗ trợ khách hàng, xác minh thành viên, ghi thu chi và tự động g�
 
 Xử lý các cuộc trò chuyện của khách hàng trong các cuộc trò chuyện riêng tư, nhóm hỗ trợ hoặc bảng điều khiển web. Quản lý trả lời, quyền của nhóm, thông điệp chào mừng và bàn phím tùy chỉnh. Mỗi bot giữ dữ liệu khách hàng và doanh nghiệp tách biệt.
 
+[Hướng dẫn sử dụng](https://github.com/mbotj/telegram-two-way-bot-guide/blob/main/languages/vi.md)
+
 Không có nhóm hỗ trợ, chủ sở hữu có thể trả lời trực tiếp cho một thông báo khách hàng riêng tư. Sau khi liên kết một nhóm, trả lời vào tin nhắn được trích dẫn hoặc trong chủ đề của khách hàng. Bạn cũng có thể sử dụng hộp thư web.
 
 ### [Bot kiểm duyệt nhóm](https://krgbot.com/intl/vi/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=vi_community_product)
 
 Cấu hình kiểm tra nhận, thông điệp chào mừng, bộ lọc từ khóa và tắt âm thanh cho các nhóm Telegram. Làm cho bot là quản trị viên nhóm, sau đó cấu hình các quy tắc và kiểm tra việc giao nhận thông báo trong trò chuyện riêng tư hoặc trên web.
+
+[Hướng dẫn sử dụng](https://github.com/mbotj/telegram-group-moderation-bot-guide/blob/main/languages/vi.md)
 
 Kết nối nhóm và kiểm tra quyền.
 
@@ -30,11 +34,15 @@ Kết nối nhóm và kiểm tra quyền.
 
 Quản lý hỗ trợ, kế toán, rút thưởng miễn phí, kênh và hoạt động trong một bot trên Telegram và web. Truy cập phụ thuộc vào các mô-đun được kích hoạt và quyền của thành viên.
 
+[Hướng dẫn sử dụng](https://github.com/mbotj/telegram-all-in-one-bot-guide/blob/main/languages/vi.md)
+
 Trả lời các câu hỏi khách hàng riêng tư trong nhóm hỗ trợ liên kết hoặc hộp thư web.
 
 ### [Bot ghi sổ](https://krgbot.com/intl/vi/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=vi_bookkeeping_product)
 
 Ghi nhận thu nhập và chi phí theo tên. Xem sổ sách và quản lý quyền truy cập và cài đặt bot trong một bảng điều khiển dành riêng.
+
+[Hướng dẫn sử dụng](https://github.com/mbotj/telegram-bookkeeping-bot-guide/blob/main/languages/vi.md)
 
 Ghi nhận thu nhập, chi phí, tên và ghi chú. Đo lường số lượng trước khi ghi nếu cần thiết.
 
@@ -42,11 +50,15 @@ Ghi nhận thu nhập, chi phí, tên và ghi chú. Đo lường số lượng t
 
 Gửi quảng cáo cung và cầu trong Telegram. Quản lý mẫu, luật, đánh giá, giao hàng và thông điệp trực tuyến. Mỗi bot quản lý người dùng và thanh toán riêng biệt.
 
+[Hướng dẫn sử dụng](https://github.com/mbotj/telegram-supply-bot-guide/blob/main/languages/vi.md)
+
 Theo mẫu gửi, thêm các nút phương tiện hoặc liên kết nếu được bật, sau đó xem trước và gửi.
 
 ### [Bot nhóm chuyên dụng](https://krgbot.com/intl/vi/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=vi_yiitd_product)
 
 Quản lý các nhóm kinh doanh, nhà cung cấp, người mua, xác nhận giao dịch và tin nhắn nhóm trong một bot Telegram và bảng điều khiển web chuyên dụng.
+
+[Hướng dẫn sử dụng](https://github.com/mbotj/telegram-dedicated-group-bot-guide/blob/main/languages/vi.md)
 
 Cấu hình mẫu nhóm kinh doanh, địa chỉ, hình ảnh và quyền của nhân viên.
 
@@ -54,17 +66,23 @@ Cấu hình mẫu nhóm kinh doanh, địa chỉ, hình ảnh và quyền của 
 
 Quản lý giới hạn báo cáo, nhân viên và đơn hàng theo nhóm. Xem trước và công bố báo cáo, nhận xác nhận khách hàng và theo dõi hoàn thành hoặc hủy bỏ bởi cả hai bên. Giới hạn chỉ là hồ sơ kế toán. Không có tiền được giữ hay chuyển.
 
+[Hướng dẫn sử dụng](https://github.com/mbotj/telegram-filing-bot-guide/blob/main/languages/vi.md)
+
 Đặt số nhóm, tiền tệ, phương pháp thanh toán, giới hạn và trạng thái kích hoạt. Kiểm tra số lượng đã sử dụng và còn lại.
 
 ### [Bot xác minh nhóm](https://krgbot.com/intl/vi/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=vi_groupguard_product)
 
 Quản lý quyền truy cập nhóm, từ khóa, lời chào, cài đặt sẵn chia sẻ và mở và đóng phiên trên Telegram và web. Truy cập phụ thuộc vào quyền của chủ sở hữu và quản trị.
 
+[Hướng dẫn sử dụng](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/vi.md)
+
 Chọn sự khớp chính xác hoặc một phần từ khóa, nhiều câu trả lời, vai trò phù hợp và trạng thái kích hoạt.
 
 ### [Bot cửa hàng thẻ](https://krgbot.com/intl/vi/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=vi_card_shop_product)
 
 Xem hàng trên Telegram và thanh toán trong trình duyệt. Quản lý danh mục, giao hàng và tồn kho.
+
+[Hướng dẫn sử dụng](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/vi.md)
 
 Dùng bot riêng cho từng cửa hàng.
 

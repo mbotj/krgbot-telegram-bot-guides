@@ -18,11 +18,15 @@
 
 プライベートチャット、サポートグループ、ウェブダッシュボードで顧客の会話を扱う。返信、チームの権限、歓迎メッセージ、カスタムキーボードを管理します。各ボットは顧客とビジネスデータを分離して保持する。
 
+[操作ガイド](https://github.com/mbotj/telegram-two-way-bot-guide/blob/main/languages/ja.md)
+
 支援グループがない場合，オーナは顧客の通知に直接私的に返信できる。グループをリンクした後，引用されたメッセージまたは顧客のトピックに返信する。ウェブインボックスも使えます。
 
 ### [グループ管理ボット](https://krgbot.com/intl/ja/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_community_product)
 
 Telegram グループのための入会チェック、歓迎メッセージ、キーワードフィルタ、ミュートを設定します。グループ管理者にすると、ルールを設定し、プライベートチャットやウェブ上での発表の配信をチェックできます。
+
+[操作ガイド](https://github.com/mbotj/telegram-group-moderation-bot-guide/blob/main/languages/ja.md)
 
 グループに接続し、権限を確認します。
 
@@ -30,11 +34,15 @@ Telegram グループのための入会チェック、歓迎メッセージ、�
 
 支援、簿記、無料抽選、チャンネル、および操作を Telegram とウェブ上の一つのボットで管理します。アクセスは有効化されたモジュールとメンバーの権限に依存します。
 
+[操作ガイド](https://github.com/mbotj/telegram-all-in-one-bot-guide/blob/main/languages/ja.md)
+
 私的な顧客の質問に対しては、リンクされたサポートグループまたはウェブインボックスで回答します。
 
 ### [記帳ボット](https://krgbot.com/intl/ja/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_bookkeeping_product)
 
 グループの収入と支出を名前で記録する。専用のダッシュボードでレジストリを見て、権限とボットの設定を管理します。
+
+[操作ガイド](https://github.com/mbotj/telegram-bookkeeping-bot-guide/blob/main/languages/ja.md)
 
 収入、支出、名前、メモを記録する。必要なら、記録前に量を計算します。
 
@@ -42,11 +50,15 @@ Telegram グループのための入会チェック、歓迎メッセージ、�
 
 需要・供給の広告を Telegram で提出する。テンプレート、ルール、レビュー、配達、メッセージをオンラインで管理する。各ボットはユーザと支払いを別々に管理する。
 
+[操作ガイド](https://github.com/mbotj/telegram-supply-bot-guide/blob/main/languages/ja.md)
+
 提出テンプレートに従い、有効にした場合はメディアまたはリンクボタンを追加し、プレビューして提出します。
 
 ### [専用グループボット](https://krgbot.com/intl/ja/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_yiitd_product)
 
 ビジネスグループ、供給者、買い手、取引確認、グループメッセージを専用のTelegramボットとウェブダッシュボードで管理する。
+
+[操作ガイド](https://github.com/mbotj/telegram-dedicated-group-bot-guide/blob/main/languages/ja.md)
 
 企業グループのテンプレート、住所、画像、スタッフの権限を設定します。
 
@@ -54,17 +66,23 @@ Telegram グループのための入会チェック、歓迎メッセージ、�
 
 グループごとに報告制限、スタッフ、注文を管理します。また，顧客の確認を得て，両者による完了・キャンセルを追跡する。限界は会計記録のみです。資金は保有されず、移動されない。
 
+[操作ガイド](https://github.com/mbotj/telegram-filing-bot-guide/blob/main/languages/ja.md)
+
 グループ番号、通貨、決済方法、制限、活性化状態を設定します。使用済みと利用可能な量を確認します。
 
 ### [グループ認証ボット](https://krgbot.com/intl/ja/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_groupguard_product)
 
 Telegram とウェブ上でグループの権限、キーワード、挨拶、共有プリセット、セッションの開閉を管理します。アクセスは所有者と管理者の権限に依存します。
 
+[操作ガイド](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/ja.md)
+
 キーワードの完全または部分的な一致、複数回答、有効な役割、活性化状態を設定します。
 
 ### [カード販売ボット](https://krgbot.com/intl/ja/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_card_shop_product)
 
 Telegram で商品を選び、ブラウザで決済します。 分類、納品方法、在庫を管理します。
+
+[操作ガイド](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/ja.md)
 
 店舗ごとに専用ボットを使います。
 

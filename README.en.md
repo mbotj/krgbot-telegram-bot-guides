@@ -25,55 +25,55 @@ Set up a Telegram bot without writing code. Choose a task, configure your bot in
 
 Route private messages to a support team. Send a real question after `/start`. Reply to the forwarded message in the correct chat or customer topic and check that the sender gets one reply.
 
-[Setup notes](guides/telegram-customer-service-bot.md) · [Product](https://krgbot.com/intl/en/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=customer-service_en) · [Full guide](https://krgbot.com/bots/twoway/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=customer-service_en)
+[Setup notes](guides/telegram-customer-service-bot.md) · [Product](https://krgbot.com/intl/en/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=customer-service_en) · [Full guide](https://krgbot.com/bots/twoway/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=customer-service_en) · [User guide](https://github.com/mbotj/telegram-two-way-bot-guide/blob/main/languages/en.md)
 
 ### Group Moderation Bot
 
 Verify new members and filter spam. Use a test supergroup. Verify that an ordinary member can speak after verification and that only the test keyword triggers moderation.
 
-[Setup notes](guides/telegram-group-moderation-bot.md) · [Product](https://krgbot.com/intl/en/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-moderation_en) · [Full guide](https://krgbot.com/bots/community/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-moderation_en)
+[Setup notes](guides/telegram-group-moderation-bot.md) · [Product](https://krgbot.com/intl/en/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-moderation_en) · [Full guide](https://krgbot.com/bots/community/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-moderation_en) · [User guide](https://github.com/mbotj/telegram-group-moderation-bot-guide/blob/main/languages/en.md)
 
 ### All-in-One Telegram Bot
 
 Combine support, moderation, ledgers and channel posts. Enable one module at a time. Give a teammate access to support, verify a test reply and check their role before adding channel or ledger duties.
 
-[Setup notes](guides/telegram-all-in-one-bot.md) · [Product](https://krgbot.com/intl/en/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=all-in-one_en) · [Full guide](https://krgbot.com/bots/support/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=all-in-one_en)
+[Setup notes](guides/telegram-all-in-one-bot.md) · [Product](https://krgbot.com/intl/en/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=all-in-one_en) · [Full guide](https://krgbot.com/bots/support/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=all-in-one_en) · [User guide](https://github.com/mbotj/telegram-all-in-one-bot-guide/blob/main/languages/en.md)
 
 ### Group Bookkeeping Bot
 
 Track income and expenses in a group ledger. In a separate test ledger, check `/help` for the current commands. A sample income of 100 and an expense of 50 should produce two entries and a net change of 50.
 
-[Setup notes](guides/telegram-bookkeeping-bot.md) · [Product](https://krgbot.com/intl/en/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=bookkeeping_en) · [Full guide](https://krgbot.com/bots/bookkeeping/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=bookkeeping_en)
+[Setup notes](guides/telegram-bookkeeping-bot.md) · [Product](https://krgbot.com/intl/en/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=bookkeeping_en) · [Full guide](https://krgbot.com/bots/bookkeeping/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=bookkeeping_en) · [User guide](https://github.com/mbotj/telegram-bookkeeping-bot-guide/blob/main/languages/en.md)
 
 ### Listings and Submissions Bot
 
 Review submissions and publish approved listings. Check the destination ID before publishing. Contributors can use `/submission` to check review status. Approval and delivery are separate steps.
 
-[Setup notes](guides/telegram-listings-bot.md) · [Product](https://krgbot.com/intl/en/bots/supply?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=listings_en) · [Full guide](https://krgbot.com/bots/supply/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=listings_en)
+[Setup notes](guides/telegram-listings-bot.md) · [Product](https://krgbot.com/intl/en/bots/supply?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=listings_en) · [Full guide](https://krgbot.com/bots/supply/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=listings_en) · [User guide](https://github.com/mbotj/telegram-supply-bot-guide/blob/main/languages/en.md)
 
 ### Business Group Bot
 
 Manage business groups, templates and roles. Use a dedicated test group before changing a shared template. Send the group name command and the new name as two lines of one message.
 
-[Setup notes](guides/telegram-business-groups-bot.md) · [Product](https://krgbot.com/intl/en/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=business-groups_en) · [Full guide](https://krgbot.com/yiitd/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=business-groups_en)
+[Setup notes](guides/telegram-business-groups-bot.md) · [Product](https://krgbot.com/intl/en/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=business-groups_en) · [Full guide](https://krgbot.com/yiitd/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=business-groups_en) · [User guide](https://github.com/mbotj/telegram-dedicated-group-bot-guide/blob/main/languages/en.md)
 
 ### Order Tracking Bot
 
 Track order status and confirmations from both parties. Check the numeric user ID, currency and available limit in the preview. A request to close an order still needs confirmation. This tool records activity and does not hold or transfer funds.
 
-[Setup notes](guides/telegram-order-tracking-bot.md) · [Product](https://krgbot.com/intl/en/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=order-tracking_en) · [Full guide](https://krgbot.com/bots/filing/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=order-tracking_en)
+[Setup notes](guides/telegram-order-tracking-bot.md) · [Product](https://krgbot.com/intl/en/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=order-tracking_en) · [Full guide](https://krgbot.com/bots/filing/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=order-tracking_en) · [User guide](https://github.com/mbotj/telegram-filing-bot-guide/blob/main/languages/en.md)
 
 ### Group Verification Bot
 
 Verify group details and display official contacts. Compare the displayed group card with the registered group ID and contact details. For new-member challenges, choose the Group Moderation Bot instead.
 
-[Setup notes](guides/telegram-group-verification-bot.md) · [Product](https://krgbot.com/intl/en/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-verification_en) · [Full guide](https://krgbot.com/bots/groupguard/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-verification_en)
+[Setup notes](guides/telegram-group-verification-bot.md) · [Product](https://krgbot.com/intl/en/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-verification_en) · [Full guide](https://krgbot.com/bots/groupguard/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-verification_en) · [User guide](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/en.md)
 
 ### Digital Delivery Bot
 
 Manage a storefront and deliver digital goods. Compare the storefront with the merchant dashboard from a buyer account. Check stock, price and delivery method. Previewing an item does not test payment or delivery.
 
-[Setup notes](guides/telegram-digital-delivery-bot.md) · [Product](https://krgbot.com/intl/en/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=digital-delivery_en) · [Full guide](https://krgbot.com/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=digital-delivery_en)
+[Setup notes](guides/telegram-digital-delivery-bot.md) · [Product](https://krgbot.com/intl/en/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=digital-delivery_en) · [Full guide](https://krgbot.com/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=digital-delivery_en) · [User guide](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/en.md)
 
 Never post a bot token, management key, customer data or inventory codes on GitHub. This repository contains user documentation only.
 

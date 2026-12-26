@@ -18,11 +18,15 @@
 
 निजी चैट, समर्थन समूहों या वेब डैशबोर्ड में ग्राहक बातचीत का प्रबंधन करें। जवाबों, टीम अनुमतियों, स्वागत संदेशों और मनपसंद कुंजीपटल का प्रबंधन करें. प्रत्येक बॉट ग्राहक और व्यवसाय डेटा को अलग रखता है।
 
+[उपयोग गाइड](https://github.com/mbotj/telegram-two-way-bot-guide/blob/main/languages/hi.md)
+
 एक समर्थन समूह के बिना, मालिक निजी रूप से ग्राहक सूचना को सीधे जवाब दे सकता है। एक समूह को लिंक करने के बाद, उद्धृत संदेश या ग्राहक के विषय में जवाब दें। आप वेब इनबॉक्स का भी उपयोग कर सकते हैं.
 
 ### [समूह मॉडरेशन बॉट](https://krgbot.com/intl/hi/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=hi_community_product)
 
 Telegram समूहों के लिए प्रवेश जाँच, स्वागत संदेश, कीवर्ड फ़िल्टर तथा मौटिंग सेटअप करें. बॉट को एक समूह प्रशासक बनाएँ, फिर नियमों को कॉन्फ़िगर करें और निजी चैट या वेब पर अधिसूचना वितरणों को जाँचें.
+
+[उपयोग गाइड](https://github.com/mbotj/telegram-group-moderation-bot-guide/blob/main/languages/hi.md)
 
 समूहों को जोड़ें तथा अनुमतियाँ जाँचें.
 
@@ -30,11 +34,15 @@ Telegram समूहों के लिए प्रवेश जाँच, �
 
 एक बॉट में Telegram और वेब पर समर्थन, लेखा-जोखा, मुफ्त पुरस्कार ड्रा, चैनल और संचालन का प्रबंधन करें। आप किन सुविधाओं का उपयोग कर सकते हैं, यह चालू मॉड्यूल और आपकी अनुमतियों पर निर्भर है।
 
+[उपयोग गाइड](https://github.com/mbotj/telegram-all-in-one-bot-guide/blob/main/languages/hi.md)
+
 ग्राहकों के निजी प्रश्नों का जवाब लिंक्ड समर्थन समूह या वेब इनबॉक्स में दें।
 
 ### [लेखा बॉट](https://krgbot.com/intl/hi/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=hi_bookkeeping_product)
 
 नाम द्वारा समूह आय और खर्च रिकॉर्ड करें. एक समर्पित डैशबोर्ड में खाता बही देखें और अनुमतियों और बॉट सेटिंग्स का प्रबंधन करें.
+
+[उपयोग गाइड](https://github.com/mbotj/telegram-bookkeeping-bot-guide/blob/main/languages/hi.md)
 
 रिकॉर्ड आय, खर्च, नाम और नोट्स. यदि आवश्यक हो तो रिकॉर्ड करने से पहले मात्राओं की गणना करें.
 
@@ -42,11 +50,15 @@ Telegram समूहों के लिए प्रवेश जाँच, �
 
 Telegram में आपूर्ति और मांग विज्ञापन जमा करें. टेम्पलेट, नियम, समीक्षाएं, वितरण और संदेश ऑनलाइन प्रबंधित करें. प्रत्येक बॉट उपयोगकर्ताओं और भुगतानों को अलग-अलग प्रबंधित करता है।
 
+[उपयोग गाइड](https://github.com/mbotj/telegram-supply-bot-guide/blob/main/languages/hi.md)
+
 जमा करने के टेम्पलेट का पालन करें, मीडिया या लिंक बटन जोड़ें यदि सक्षम किया गया है, फिर पूर्वावलोकन करें और जमा करें.
 
 ### [समर्पित समूह बॉट](https://krgbot.com/intl/hi/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=hi_yiitd_product)
 
 व्यापार समूहों, आपूर्तिकर्ताओं, खरीदारों, लेनदेन पुष्टिकरण और समूह संदेशों का प्रबंधन एक समर्पित Telegram बॉट और वेब डैशबोर्ड में करें।
+
+[उपयोग गाइड](https://github.com/mbotj/telegram-dedicated-group-bot-guide/blob/main/languages/hi.md)
 
 व्यवसाय समूह टेम्पलेट, पता, छवियों और कर्मचारियों की अनुमतियाँ सेट करें.
 
@@ -54,17 +66,23 @@ Telegram में आपूर्ति और मांग विज्ञा�
 
 समूह द्वारा रिपोर्टिंग सीमाओं, कर्मचारियों और आदेशों का प्रबंधन करें। रिपोर्टों का पूर्वावलोकन और प्रकाशन, ग्राहक पुष्टि प्राप्त करें और दोनों पक्षों द्वारा पूर्णता या रद्द को ट्रैक करें। सीमा का इस्तेमाल सिर्फ़ हिसाब रखने के लिए होता है। कोई भी धन नहीं रखा या स्थानांतरित किया जाता है।
 
+[उपयोग गाइड](https://github.com/mbotj/telegram-filing-bot-guide/blob/main/languages/hi.md)
+
 समूह संख्या, मुद्रा, निपटान विधि, सीमा तथा सक्रियण स्थिति नियत करें. उपयोग में और उपलब्ध राशि जाँचें.
 
 ### [समूह सत्यापन बॉट](https://krgbot.com/intl/hi/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=hi_groupguard_product)
 
 समूह अनुमतियाँ, कीवर्ड, अभिवादन, साझा पूर्वनिर्धारित और Telegram और वेब पर सत्र खोलने और बंद करने का प्रबंधन करें. पहुँच मालिक और व्यवस्थापकों की अनुमतियों पर निर्भर है।
 
+[उपयोग गाइड](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/hi.md)
+
 सटीक या आंशिक कीवर्ड मेल, बहु उत्तर, योग्य भूमिकाएँ तथा सक्रियण स्थिति सेट करें.
 
 ### [कार्ड स्टोर बॉट](https://krgbot.com/intl/hi/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=hi_card_shop_product)
 
 Telegram पर देखें और ब्राउज़र में भुगतान करें। श्रेणियाँ, डिलीवरी और स्टॉक संभालें।
+
+[उपयोग गाइड](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/hi.md)
 
 हर दुकान के लिए अलग बॉट रखें।
 

@@ -18,11 +18,15 @@
 
 จัดการการสนทนาของลูกค้าในช็อตส่วนตัว, กลุ่มสนับสนุนหรือหน้าจอควบคุมทางเว็บ จัดการการตอบกลับ สิทธิ์ของทีม ข้อความต้อนรับ และแป้นพิมพ์ที่กำหนดเอง บอตแต่ละตัว เก็บข้อมูลลูกค้าและข้อมูลธุรกิจแยกกัน
 
+[คู่มือการใช้งาน](https://github.com/mbotj/telegram-two-way-bot-guide/blob/main/languages/th.md)
+
 หากไม่มีกลุ่มสนับสนุน เจ้าของสามารถตอบกลับโดยตรง ถึงการแจ้งเตือนของลูกค้าในส่วนตัว หลังจากที่เชื่อมโยงกลุ่มแล้ว ตอบกลับไปยังจดหมายที่อ้างอิง หรือในหัวข้อของลูกค้า คุณยังสามารถใช้กล่องอีเมลของเว็บได้อีกด้วย
 
 ### [บอตดูแลกลุ่ม](https://krgbot.com/intl/th/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=th_community_product)
 
 ตั้งค่าการตรวจสอบการเข้าร่วม, ข้อความต้อนรับ, ตัวกรองคำสำคัญ และปิดเสียงสำหรับกลุ่ม Telegram ทำให้บอตเป็นผู้ดูแลกลุ่ม จากนั้นปรับแต่งกฎ และตรวจสอบการส่งข้อความแจ้งเตือนในชุมนุมส่วนตัว หรือบนเว็บ
+
+[คู่มือการใช้งาน](https://github.com/mbotj/telegram-group-moderation-bot-guide/blob/main/languages/th.md)
 
 เชื่อมต่อกลุ่มและตรวจสอบสิทธิ์
 
@@ -30,11 +34,15 @@
 
 จัดการการสนับสนุน บัญชี การประกวดฟรี ช่องทางและการปฏิบัติการ ในบอตหนึ่งบน Telegram และเวบ การเข้าถึงขึ้นอยู่กับการเปิดใช้งานโมดูลและสิทธิ์ของสมาชิก
 
+[คู่มือการใช้งาน](https://github.com/mbotj/telegram-all-in-one-bot-guide/blob/main/languages/th.md)
+
 ตอบคำถามส่วนตัวของลูกค้าในกลุ่มสนับสนุนที่เชื่อมโยงหรือกล่องรับอีเมล
 
 ### [บอตบัญชี](https://krgbot.com/intl/th/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=th_bookkeeping_product)
 
 ทำบันทึกรายรับและค่าใช้จ่ายของกลุ่ม ตามชื่อ แสดงบันทึกและจัดการสิทธิ์และตั้งค่าของบอตในแดชบอร์ดที่มอบหมาย
+
+[คู่มือการใช้งาน](https://github.com/mbotj/telegram-bookkeeping-bot-guide/blob/main/languages/th.md)
 
 ทำบันทึกรายรับ ค่าใช้จ่าย ชื่อและข้อความ หากจำเป็น คำนวณจำนวนก่อนบันทึก
 
@@ -42,11 +50,15 @@
 
 ส่งโฆษณาการจัดหาและความต้องการใน Telegram จัดการแบบฟอร์ม กฎ การตรวจสอบ การส่งมอบ และข้อความออนไลน์ บอตแต่ละตัวจัดการผู้ใช้และการชำระเงินแยกกัน
 
+[คู่มือการใช้งาน](https://github.com/mbotj/telegram-supply-bot-guide/blob/main/languages/th.md)
+
 ทำตามแบบฟอร์มการส่งเข้าระบบ เพิ่มปุ่มสื่อหรือปุ่มเชื่อมโยง หากเปิดใช้งานแล้ว แสดงตัวอย่างและส่งเข้าระบบ
 
 ### [บอตกลุ่มเฉพาะ](https://krgbot.com/intl/th/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=th_yiitd_product)
 
 จัดการกลุ่มธุรกิจ ผู้จัดจำหน่าย ผู้ซื้อ การยืนยันการทำธุรกรรม และข้อความกลุ่ม ใน บอต Telegram และ แดชบอร์ดเว็บ ที่มอบหมาย
+
+[คู่มือการใช้งาน](https://github.com/mbotj/telegram-dedicated-group-bot-guide/blob/main/languages/th.md)
 
 ตั้งค่าแม่แบบกลุ่มธุรกิจ ที่อยู่ รูปภาพ และสิทธิ์ของพนักงาน
 
@@ -54,17 +66,23 @@
 
 จัดการขอบเขตการรายงาน บุคลากร และคำสั่งโดยกลุ่ม แสดงตัวอย่างและเผยแพร่รายงาน ได้รับการยืนยันจากลูกค้า และติดตามการเสร็จสิ้นหรือยกเลิกโดยทั้งสองฝ่าย จำกัดเฉพาะบันทึกบัญชีเท่านั้น ไม่มีเงินฝากหรือเงินฝากที่ถูกโอนย้าย
 
+[คู่มือการใช้งาน](https://github.com/mbotj/telegram-filing-bot-guide/blob/main/languages/th.md)
+
 ตั้งค่าหมายเลขกลุ่ม, เงินตรา, วิธีชำระเงิน, ค่าจำกัดและสถานะการเปิดใช้งาน ตรวจสอบจำนวนที่ใช้และเหลือ
 
 ### [บอตตรวจสอบกลุ่ม](https://krgbot.com/intl/th/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=th_groupguard_product)
 
 จัดการสิทธิ์ในการเข้าใช้กลุ่ม, คำค้น, คำอวยพร, ตั้งค่าก่อนใช้งานร่วมกัน และเปิดและปิดวาระงานบน Telegram และเว็บ การเข้าถึงขึ้นอยู่กับสิทธิ์ของเจ้าของและผู้ดูแลระบบ
 
+[คู่มือการใช้งาน](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/th.md)
+
 ตั้งค่าการค้นหาคำหลักที่ตรงกันหรือไม่ตรงกัน, คำตอบหลายตัว, บทบาทที่เหมาะสมและสถานะการทำงาน
 
 ### [บอตร้านขายบัตร](https://krgbot.com/intl/th/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=th_card_shop_product)
 
 เลือกสินค้าใน Telegram และจ่ายผ่านเบราว์เซอร์ จัดการหมวดหมู่ การส่งมอบ และสต็อก
+
+[คู่มือการใช้งาน](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/th.md)
 
 ใช้บอตแยกสำหรับแต่ละร้าน
 

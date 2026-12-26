@@ -18,11 +18,15 @@
 
 通過私聊、客服群和網頁工作台接待客戶，集中管理雙向消息、團隊權限、歡迎消息與自訂鍵盤。每台機械人獨立管理客戶和業務數據。
 
+[操作指南](https://github.com/mbotj/telegram-two-way-bot-guide/blob/main/languages/zh-HK.md)
+
 客戶消息與回覆：未綁定客服群時，所有者可在私聊中引用對應客戶通知回覆。綁定後可在普通群引用回覆，或在對應客戶話題回覆；網頁收件箱也可處理諮詢。
 
 ### [群管機械人](https://krgbot.com/intl/zh-HK/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-HK_community_product)
 
 為 Telegram 群組設置入群驗證、歡迎語、關鍵字過濾和禁言。將機械人添加為群管理員後，可以在 Telegram 私聊或網頁後台設定各群規則，並查看群公告投遞結果。
+
+[操作指南](https://github.com/mbotj/telegram-group-moderation-bot-guide/blob/main/languages/zh-HK.md)
 
 群組接入與權限檢查。
 
@@ -30,11 +34,15 @@
 
 將客戶服務、團隊記賬、免費抽獎、頻道與運營工具集中在一個機械人中，通過 Telegram 和專屬 Web 工作台管理日常業務；各模塊按實際啓用狀態與成員權限使用。
 
+[操作指南](https://github.com/mbotj/telegram-all-in-one-bot-guide/blob/main/languages/zh-HK.md)
+
 客戶私聊接待：接收客戶發來的諮詢，在關聯客服群或網頁收件箱跟進與回覆。
 
 ### [記帳機械人](https://krgbot.com/intl/zh-HK/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-HK_bookkeeping_product)
 
 在群內記錄收入、支出和姓名賬單，通過獨立網頁後台查詢賬本、管理權限與機械人設置。
+
+[操作指南](https://github.com/mbotj/telegram-bookkeeping-bot-guide/blob/main/languages/zh-HK.md)
 
 收入、支出、姓名和備註記賬，支持計算後記賬。
 
@@ -42,11 +50,15 @@
 
 通過 Telegram 自助發佈供需廣告，在專屬 Web 後台管理模板、規則、審核、投遞及運營消息；每個克隆實例獨立管理用戶和收款。
 
+[操作指南](https://github.com/mbotj/telegram-supply-bot-guide/blob/main/languages/zh-HK.md)
+
 自助投稿：按發佈模板填寫正文，根據開關添加媒體與鏈接按鈕，預覽後提交。
 
 ### [專群機械人](https://krgbot.com/intl/zh-HK/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-HK_yiitd_product)
 
 通過獨立 Telegram 機械人及專屬網頁工作台，管理業務組、供需人員、交易確認和群消息。
+
+[操作指南](https://github.com/mbotj/telegram-dedicated-group-bot-guide/blob/main/languages/zh-HK.md)
 
 業務組模板、地址、圖片與人員分工授權。
 
@@ -54,17 +66,23 @@
 
 按群管理報備額度、人員和訂單，通過預覽發佈、客戶確認及雙方完成或取消記錄業務進度；額度只記賬，不託管或轉移資金。
 
+[操作指南](https://github.com/mbotj/telegram-filing-bot-guide/blob/main/languages/zh-HK.md)
+
 群資料與額度：設置群編號、幣種、結算方式、額度和啓停，查看已佔用與可用額度。
 
 ### [驗群機械人](https://krgbot.com/intl/zh-HK/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-HK_groupguard_product)
 
 在 Telegram 與獨立 Web 工作台管理群權限、關鍵字、歡迎消息、共享預設及上下課，按所有者和授權管理員範圍操作。
 
+[操作指南](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/zh-HK.md)
+
 關鍵字回覆：精確或模糊匹配、多條回覆、觸發身份和啓停設置。
 
 ### [發卡機械人](https://krgbot.com/intl/zh-HK/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-HK_card_shop_product)
 
 在 Telegram 瀏覽並於瀏覽器結帳。 管理分類、交付方式和庫存。
+
+[操作指南](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/zh-HK.md)
 
 每家商店使用獨立機械人。
 

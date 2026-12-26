@@ -18,11 +18,15 @@
 
 معالجة محادثات العملاء في المحادثات الخاصة، أو مجموعات الدعم أو لوحة التحكم على شبكة الإنترنت. إدارة الردود، وتصاريح الفريق، ورسائل الترحيب، ولوحات مفاتيح مخصصة. كل بوت يحافظ على بيانات العملاء وبيانات الأعمال التجارية منفصلة.
 
+[دليل الاستخدام](https://github.com/mbotj/telegram-two-way-bot-guide/blob/main/languages/ar.md)
+
 وبدون مجموعة دعم، يمكن للمالك أن يرد مباشرة على إخطار العميل على انفراد. بعد ربط مجموعة، الرد على الرسالة المقتبسة أو في موضوع العميل. ويمكنك أيضا استخدام صندوق البريد الوارد على شبكة الإنترنت.
 
 ### [بوت الإشراف على المجموعات](https://krgbot.com/intl/ar/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_community_product)
 
 إنشاء عمليات التحقق من القبول، ورسائل الترحيب، ومرشحات الكلمات الرئيسية، ووقف التشغيل للمجموعات Telegram. جعل البوت مدير مجموعة، ثم تكوين القواعد والتحقق من تسليم الإعلانات في الدردشة الخاصة أو على شبكة الإنترنت.
+
+[دليل الاستخدام](https://github.com/mbotj/telegram-group-moderation-bot-guide/blob/main/languages/ar.md)
 
 ربط المجموعات والتحقق من الصلاحيات.
 
@@ -30,11 +34,15 @@
 
 إدارة الدعم، وحفظ الدفاتر، وتسديد الجوائز المجانية، والقنوات والعمليات في بوت واحد على Telegram والشبكة. ويتوقف الوصول على الوحدات المعمول بها وعلى تصاريح الأعضاء.
 
+[دليل الاستخدام](https://github.com/mbotj/telegram-all-in-one-bot-guide/blob/main/languages/ar.md)
+
 الرد على استفسارات العملاء الخاصة في مجموعة الدعم المرتبطة أو صندوق البريد الوارد على شبكة الإنترنت.
 
 ### [بوت الحسابات](https://krgbot.com/intl/ar/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_bookkeeping_product)
 
 تسجيل إيرادات ونفقات المجموعة حسب الاسم. انظر دفاتر الأستاذ وإدارة الإذن وإعدادات البوت في لوحة متابعة مخصصة.
+
+[دليل الاستخدام](https://github.com/mbotj/telegram-bookkeeping-bot-guide/blob/main/languages/ar.md)
 
 تسجيل الإيرادات والمصروفات والأسماء والملاحظات. حساب المبالغ قبل التسجيل إذا لزم الأمر.
 
@@ -42,11 +50,15 @@
 
 تقديم إعلانات العرض والطلب في Telegram. إدارة النماذج والقواعد والاستعراضات والتسليمات والرسائل على الإنترنت. ويدير كل بوت المستخدمين والمدفوعات بشكل منفصل.
 
+[دليل الاستخدام](https://github.com/mbotj/telegram-supply-bot-guide/blob/main/languages/ar.md)
+
 اتبع نموذج التقديم، وأضف وسائط أو أزرار وصلات إذا كان ذلك متاحاً، ثم انظر وتقديم.
 
 ### [بوت المجموعات المخصصة](https://krgbot.com/intl/ar/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_yiitd_product)
 
 أدِر مجموعات العمل والمورّدين والمشترين وتأكيدات المعاملات ورسائل المجموعات عبر بوت Telegram مخصص ولوحة تحكم على الويب.
+
+[دليل الاستخدام](https://github.com/mbotj/telegram-dedicated-group-bot-guide/blob/main/languages/ar.md)
 
 وضع نماذج مجموعات الأعمال التجارية، والعناوين، والصور، وإذن الموظفين.
 
@@ -54,17 +66,23 @@
 
 إدارة حدود الإبلاغ، والموظفين والأوامر حسب المجموعة. استعراض ونشر التقارير، والحصول على تأكيد العميل وتتبع الإنجاز أو الإلغاء من قبل الطرفين. والحدود هي سجلات محاسبية فقط. ولا تحتفظ بأي أموال أو تنقلها.
 
+[دليل الاستخدام](https://github.com/mbotj/telegram-filing-bot-guide/blob/main/languages/ar.md)
+
 تحديد رقم المجموعة، والعملة، وطريقة التسوية، والحد الأقصى، وحالة التنشيط. التحقق من الكميات المستخدمة والمتاحة.
 
 ### [بوت التحقق من المجموعات](https://krgbot.com/intl/ar/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_groupguard_product)
 
 إدارة تصاريح المجموعة، والكلمات الرئيسية، والتحية، والترتيبات المسبقة المشتركة وفتح الجلسة وإغلاقها على Telegram والشبكة. ويتوقف الوصول إلى هذه البرامج على أذون المالك والمدير.
 
+[دليل الاستخدام](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/ar.md)
+
 تحديد المطابقة الدقيقة أو الجزئية للكلمات الرئيسية، والردود المتعددة، والأدوار المؤهلة وحالة التنشيط.
 
 ### [بوت متجر بطاقات](https://krgbot.com/intl/ar/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_card_shop_product)
 
 تصفح في Telegram وادفع في المتصفح. أدر الفئات والتسليم والمخزون.
+
+[دليل الاستخدام](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/ar.md)
 
 استخدم بوتًا مستقلًا لكل متجر.
 

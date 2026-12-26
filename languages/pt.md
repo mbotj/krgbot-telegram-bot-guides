@@ -18,11 +18,15 @@ Atenda clientes, verifique membros, registe receitas e despesas e automatize o e
 
 Lide com conversas de clientes em chats privados, grupos de suporte ou no painel da web. Gerencie respostas, permissões de equipe, mensagens de boas-vindas e teclados personalizados. Cada bot mantém os dados do cliente e da empresa separados.
 
+[Guia de utilização](https://github.com/mbotj/telegram-two-way-bot-guide/blob/main/languages/pt.md)
+
 Sem um grupo de suporte, o proprietário pode responder diretamente a uma notificação do cliente em privado. Depois de vincular um grupo, responda à mensagem citada ou no tópico do cliente. Você também pode usar a caixa de entrada da web.
 
 ### [Bot de moderação](https://krgbot.com/intl/pt/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=pt_community_product)
 
 Configure verificações de admissão, mensagens de boas-vindas, filtros de palavras-chave e silenciamento para grupos Telegram. Torne o bot um administrador de grupo, configure regras e verifique as entregas de anúncios em bate-papo privado ou na web.
+
+[Guia de utilização](https://github.com/mbotj/telegram-group-moderation-bot-guide/blob/main/languages/pt.md)
 
 Conecte grupos e verifique permissões.
 
@@ -30,11 +34,15 @@ Conecte grupos e verifique permissões.
 
 Gerencie suporte, contabilidade, sorteios gratuitos, canais e operações em um bot no Telegram e na web. O acesso depende dos módulos habilitados e das permissões de membros.
 
+[Guia de utilização](https://github.com/mbotj/telegram-all-in-one-bot-guide/blob/main/languages/pt.md)
+
 Responda a consultas privadas de clientes no grupo de suporte vinculado ou na caixa de entrada da web.
 
 ### [Bot de contabilidade](https://krgbot.com/intl/pt/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=pt_bookkeeping_product)
 
 Registre a renda e as despesas do grupo por nome. Veja os registros e gerencie permissões e configurações de bot em um painel dedicado.
+
+[Guia de utilização](https://github.com/mbotj/telegram-bookkeeping-bot-guide/blob/main/languages/pt.md)
 
 Registre receitas, despesas, nomes e notas. Calcule os valores antes de gravar, se necessário.
 
@@ -42,11 +50,15 @@ Registre receitas, despesas, nomes e notas. Calcule os valores antes de gravar, 
 
 Envie anúncios de oferta e demanda em Telegram. Gerencie modelos, regras, revisões, entregas e mensagens online. Cada bot gerencia usuários e pagamentos separadamente.
 
+[Guia de utilização](https://github.com/mbotj/telegram-supply-bot-guide/blob/main/languages/pt.md)
+
 Siga o modelo de envio, adicione mídia ou botões de link, se habilitado, depois visualize e envie.
 
 ### [Bot de grupos dedicados](https://krgbot.com/intl/pt/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=pt_yiitd_product)
 
 Gerencie grupos de negócios, fornecedores, compradores, confirmações de transações e mensagens de grupo em um bot Telegram dedicado e painel web.
+
+[Guia de utilização](https://github.com/mbotj/telegram-dedicated-group-bot-guide/blob/main/languages/pt.md)
 
 Defina modelos de grupo de negócios, endereços, imagens e permissões de funcionários.
 
@@ -54,17 +66,23 @@ Defina modelos de grupo de negócios, endereços, imagens e permissões de funci
 
 Gerencie limites de relatórios, funcionários e pedidos por grupo. Visualize e publique relatórios, obtenha a confirmação do cliente e acompanhe a conclusão ou o cancelamento por ambas as partes. Os limites são apenas registros contábeis. Nenhum fundo é retido ou transferido.
 
+[Guia de utilização](https://github.com/mbotj/telegram-filing-bot-guide/blob/main/languages/pt.md)
+
 Defina o número do grupo, moeda, método de liquidação, limite e status de ativação. Verifique as quantidades usadas e disponíveis.
 
 ### [Bot de verificação de grupos](https://krgbot.com/intl/pt/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=pt_groupguard_product)
 
 Gerencie permissões de grupo, palavras-chave, saudações, predefinições compartilhadas e abertura e fechamento de sessão no Telegram e na web. O acesso depende das permissões do proprietário e do administrador.
 
+[Guia de utilização](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/group-verification/languages/pt.md)
+
 Defina correspondência de palavra-chave exata ou parcial, várias respostas, funções elegíveis e status de ativação.
 
 ### [Bot de loja de cartões](https://krgbot.com/intl/pt/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=pt_card_shop_product)
 
 Consulte no Telegram e pague no navegador. Gerencie categorias, entregas e estoque.
+
+[Guia de utilização](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/handbooks/card-shop/languages/pt.md)
 
 Use um bot por loja.
 
