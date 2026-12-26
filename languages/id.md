@@ -1,0 +1,79 @@
+# KRG BOT · Buat bot Anda di Telegram
+
+[简体中文](../README.md) · [繁體中文（香港）](../languages/zh-HK.md) · [繁體中文（台灣）](../languages/zh-TW.md) · [English](../README.en.md) · [Русский](../languages/ru.md) · [Tiếng Việt](../languages/vi.md) · [ไทย](../languages/th.md) · **Bahasa Indonesia** · [日本語](../languages/ja.md) · [한국어](../languages/ko.md) · [Español](../languages/es.md) · [Français](../languages/fr.md) · [Português](../languages/pt.md) · [Türkçe](../languages/tr.md) · [العربية](../languages/ar.md) · [हिन्दी](../languages/hi.md)
+
+[KRG BOT](https://krgbot.com/intl/id?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_home_product) · [Buat bot](https://t.me/KRGBOT)
+
+Layani pelanggan, verifikasi anggota, catat arus kas, dan kirim kode otomatis.
+
+## Bot moderasi grup atau bot serbaguna di Telegram?
+
+[Bot moderasi grup](https://krgbot.com/intl/id/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_community_compare) — Untuk menyaring spam, pilih bot moderasi grup. Minta anggota biasa menyelesaikan verifikasi lalu membandingkan pesan biasa dengan pesan berisi kata kunci uji.
+
+[Bot serbaguna](https://krgbot.com/intl/id/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_support_compare) — Pilih bot serbaguna jika tim juga menangani pelanggan, pembukuan, atau kiriman kanal. Uji percakapan dengan dua akun sebelum memberikan izin tambahan.
+
+## Produk
+
+### [Bot dua arah](https://krgbot.com/intl/id/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_twoway_product)
+
+Mengatur percakapan pelanggan dalam obrolan pribadi, kelompok dukungan atau dashboard web. Urus jawaban, izin tim, pesan selamat datang dan papan ketik tersuai. Setiap bot menyimpan data pelanggan dan bisnis terpisah.
+
+Tanpa kelompok dukungan, pemilik dapat menjawab secara langsung ke notifikasi pelanggan secara pribadi. Setelah menghubungkan sebuah kelompok, balas ke pesan yang dikutip atau dalam topik pelanggan. Anda juga dapat menggunakan kotak masuk web.
+
+### [Bot moderasi grup](https://krgbot.com/intl/id/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_community_product)
+
+Tetapkan periksa masuk, pesan selamat datang, filter kata kunci dan muting untuk kelompok Telegram. Buat bot sebagai administrator kelompok, kemudian konfigur aturan dan periksa pengiriman pengumuman dalam obrolan pribadi atau di web.
+
+Sambungkan kelompok dan periksa izin.
+
+### [Bot serbaguna](https://krgbot.com/intl/id/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_support_product)
+
+Manajemen dukungan, pembukuan, undian hadiah gratis, saluran dan operasi dalam satu bot di Telegram dan web. Akses tergantung pada modul yang diaktifkan dan izin anggota.
+
+Jawab pertanyaan pelanggan pribadi di grup dukungan terhubung atau kotak masuk web.
+
+### [Bot pembukuan](https://krgbot.com/intl/id/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_bookkeeping_product)
+
+Catatkan pendapatan dan pengeluaran kelompok dengan nama. Lihat buku besar dan tata izin dan pengaturan bot di dashboard khusus.
+
+Catatkan pendapatan, pengeluaran, nama dan catatan. Hitung jumlah sebelum merekam jika diperlukan.
+
+### [Bot penawaran dan permintaan](https://krgbot.com/intl/id/bots/supply?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_supply_product)
+
+Kirim penawaran dan permintaan iklan di Telegram. Mengurus template, aturan, tinjauan, pengiriman dan pesan online. Setiap bot mengelola pengguna dan pembayaran secara terpisah.
+
+Ikuti template pengiriman, tambahkan media atau tombol tautan jika diaktifkan, lalu pratinjau dan kirim.
+
+### [Bot grup khusus](https://krgbot.com/intl/id/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_yiitd_product)
+
+Manage kelompok bisnis, pemasok, pembeli, konfirmasi transaksi dan pesan kelompok di Telegram bot dan dashboard web yang didedikasikan.
+
+Tetapkan template kelompok bisnis, alamat, gambar dan izin staf.
+
+### [Bot pelaporan](https://krgbot.com/intl/id/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_filing_product)
+
+Mengurus batas laporan, staf dan pesanan oleh kelompok. Pra-lihat dan terbitkan laporan, mendapatkan konfirmasi pelanggan dan melacak penyelesaian atau pembatalan oleh kedua belah pihak. Batas hanyalah catatan akuntansi. Tidak ada dana yang dipegang atau dipindahkan.
+
+Tetapkan nomor kelompok, mata uang, metode penyelesaian, batas dan status aktivasi. Periksa jumlah yang digunakan dan tersedia.
+
+### [Bot verifikasi grup](https://krgbot.com/intl/id/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_groupguard_product)
+
+Kelola izin grup, kata kunci, pesan sambutan, prasetel bersama, serta pembukaan dan penutupan sesi di Telegram dan dasbor web. Akses tergantung pada pemilik dan izin administrator.
+
+Tetapkan kata kunci yang cocok secara akurat atau sebagian, beberapa jawaban, peran yang layak dan status aktivasi.
+
+### [Bot toko kartu](https://krgbot.com/intl/id/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_card_shop_product)
+
+Pilih di Telegram dan bayar di peramban. Kelola kategori, pengiriman dan stok.
+
+Gunakan bot terpisah untuk tiap toko.
+
+## Mulai
+
+1. Lihat fitur, panduan, dan paket sesuai kebutuhan.
+2. Buka bot induk untuk membuat, membeli, atau memperpanjang.
+3. Masuk melalui produk Anda untuk mengatur dan mengelola pekerjaan harian.
+
+Rahasiakan Token dan kunci. Kirim Token hanya di chat pribadi bot induk; gunakan kunci instans untuk masuk ke web.
+
+[Lihat bot](https://krgbot.com/intl/id?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_home_end)

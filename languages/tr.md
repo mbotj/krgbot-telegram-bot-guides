@@ -1,0 +1,79 @@
+# KRG BOT · Telegram botu oluşturun
+
+[简体中文](../README.md) · [繁體中文（香港）](../languages/zh-HK.md) · [繁體中文（台灣）](../languages/zh-TW.md) · [English](../README.en.md) · [Русский](../languages/ru.md) · [Tiếng Việt](../languages/vi.md) · [ไทย](../languages/th.md) · [Bahasa Indonesia](../languages/id.md) · [日本語](../languages/ja.md) · [한국어](../languages/ko.md) · [Español](../languages/es.md) · [Français](../languages/fr.md) · [Português](../languages/pt.md) · **Türkçe** · [العربية](../languages/ar.md) · [हिन्दी](../languages/hi.md)
+
+[KRG BOT](https://krgbot.com/intl/tr?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_home_product) · [Bot oluştur](https://t.me/KRGBOT)
+
+Destek mesajlarını yönetin, üyeleri doğrulayın, hesap tutun ve otomatik kod gönderin.
+
+## Telegram için grup moderasyon botu mu, çok amaçlı bot mu?
+
+[Grup moderasyon botu](https://krgbot.com/intl/tr/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_community_compare) — Spam engellemek için grup moderasyon botuyla başlayın. Normal bir üye doğrulamayı tamamladıktan sonra biri test sözcüğünü içeren iki mesaj göndersin. Sonuçları karşılaştırın.
+
+[Çok amaçlı bot](https://krgbot.com/intl/tr/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_support_compare) — Ekibiniz müşteri desteği, muhasebe veya kanal yayınlarıyla da ilgileniyorsa çok amaçlı botu seçin. Yeni izinler vermeden önce iki hesapla mesajlaşmayı deneyin.
+
+## Ürünler
+
+### [Çift yönlü bot](https://krgbot.com/intl/tr/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_twoway_product)
+
+Özel sohbetler, destek grupları veya web dashboard'da müşteri konuşmalarını yönetin. Cevapları, takım izinlerini, hoş geldin mesajlarını ve özel klavyeleri yönetin. Her bot müşteri ve iş verilerini ayrı tutar.
+
+Destek grubu olmadan, sahibi özel olarak bir müşteri bildirimine doğrudan cevap verebilir. Bir grubu bağladıktan sonra, alıntının mesajına veya müşterinin konusuna cevap ver. Web posta kutusunu da kullanabilirsiniz.
+
+### [Grup moderasyon botu](https://krgbot.com/intl/tr/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_community_product)
+
+Telegram grupları için giriş kontrolleri, hoş geldin mesajları, anahtar kelime filtreleri ve sessizleştirme ayarları. Botu grup yöneticisi yapın, sonra kurallar ayarlayın ve özel sohbet veya web'de duyuru teslimatlarını kontrol edin.
+
+Grupları bağla ve izinleri kontrol et.
+
+### [Çok amaçlı bot](https://krgbot.com/intl/tr/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_support_product)
+
+Telegram ve web üzerinde tek bir botta destek, muhasebe, ücretsiz ödül çekilişleri, kanalları ve operasyonları yönetin. Erişim, etkinleştirilmiş modüller ve üye izinlerine bağlıdır.
+
+Bağlantılı destek grubu veya web posta kutusunda özel müşteri sorularına cevap verin.
+
+### [Muhasebe botu](https://krgbot.com/intl/tr/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_bookkeeping_product)
+
+Grup gelir ve giderlerini ad olarak kaydet. Defterleri görüntüleyin ve özel bir kontrol panelinde izinleri ve bot ayarlarını yönetin.
+
+Gelir, harcama, isim ve notları kaydet. Gerekirse kaydetmeden önce miktarları hesapla.
+
+### [Arz ve talep botu](https://krgbot.com/intl/tr/bots/supply?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_supply_product)
+
+Telegram'de arz ve talep ilanlarını gönder. Şablonları, kuralları, incelemeleri, teslimatları ve mesajları çevrimiçi olarak yönetin. Her bot kullanıcıları ve ödemeleri ayrı ayrı yönetir.
+
+Gönderme şablonunu izleyin, medya veya bağlantı düğmeleri ekleyebilirsiniz, sonra önizleme ve gönderme.
+
+### [Özel grup botu](https://krgbot.com/intl/tr/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_yiitd_product)
+
+Özel bir Telegram bot ve web dashboard'da iş grupları, tedarikçiler, alıcılar, işlem doğrulamalarını ve grup mesajlarını yönetin.
+
+İş grup şablonları, adresler, resimler ve personel izinlerini ayarlayabilirsiniz.
+
+### [Bildirim botu](https://krgbot.com/intl/tr/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_filing_product)
+
+Raporlama sınırları, personel ve gruplar tarafından siparişleri yönetin. Raporları önizleyin ve yayınlayın, müşterinin onayını alın ve her iki taraf tarafından da tamamlanma veya iptal izleyin. Limitler sadece muhasebe kayıtları. Hiçbir para tutulmuyor ya da transfer edilmemektedir.
+
+Grup numarası, para birimi, ödeme yöntemi, limit ve etkinleştirme durumunu ayarlayınız. Kullanılmış ve mevcut miktarları kontrol edin.
+
+### [Grup doğrulama botu](https://krgbot.com/intl/tr/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_groupguard_product)
+
+Telegram ve web'de grup izinleri, anahtar kelimeler, selamlamalar, paylaşılan önayarlamalar ve oturum açma ve kapatma yönetin. Erişim sahibi ve yönetici izinlerine bağlıdır.
+
+Kesin veya kısmi anahtar kelime eşleşmesi, çoklu cevaplar, uygun roller ve etkinleştirme durumunu ayarlayabilirsiniz.
+
+### [Kart mağazası botu](https://krgbot.com/intl/tr/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_card_shop_product)
+
+Telegram’da inceleyin ve tarayıcıda ödeyin. Kategori, teslimat ve stok yönetimi.
+
+Her mağaza için ayrı bot kullanın.
+
+## Başlayın
+
+1. İhtiyacınıza uygun özellikleri, kılavuzları ve planları inceleyin.
+2. Oluşturma, satın alma veya yenileme için ana bota gidin.
+3. Ayarlar ve günlük işler için ürününüzün girişini kullanın.
+
+Token ve anahtarları gizli tutun. Token yalnızca ana botun özel sohbetinde gönderilir; web girişinde bu örneğin yönetim anahtarını kullanın.
+
+[Botları incele](https://krgbot.com/intl/tr?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_home_end)

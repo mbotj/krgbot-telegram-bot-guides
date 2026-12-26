@@ -18,6 +18,21 @@
 
 正常消息保留，命中测试词的消息按规则处理。只能警告却无法删帖时，核对本群的删除消息权限。
 
+## 入群验证、删广告和禁言分别需要什么权限？
+
+| 测试任务 | 检查方式 | 如果没有生效 |
+| --- | --- | --- |
+| 新成员验证 | 用非管理员账号加入测试超级群，完成验证后发言 | 核对群 ID、入群验证开关和「限制成员」权限 |
+| 关键词过滤 | 添加仅用于测试的词 `春风测试推广`，先发「今天有春风」，再发完整测试词 | 核对规则是否启用、匹配方式和触发身份 |
+| 自动删除 | 将测试规则的处理动作设为删除，查看目标消息及处理记录 | 核对「删除消息」权限，只有警告动作时不会自动删帖 |
+| 反刷屏 | 在测试群按配置的时间窗口与条数测试 | 检查测试账号是否豁免，按设置的处理动作核对结果 |
+
+完成后停用测试规则。先在一个群里核验正常成员能聊天，再推广到其他群。
+
+### 群管机器人与验群机器人有什么区别？
+
+要审核入群、防广告或限制刷屏，使用群管。要让成员核对登记过的群资料和官方联系方式，查看[验群机器人](telegram-group-verification-bot.md)。团队还要接待私聊、管理账本或频道时，查看[全能机器人](telegram-all-in-one-bot.md)。
+
 [查看群管机器人完整操作指南](https://krgbot.com/bots/community/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-moderation) · [入群验证与防广告教程](https://krgbot.com/tutorials/telegram-group-anti-spam?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-moderation)
 
 ## Group Moderation Bot

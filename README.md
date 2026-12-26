@@ -1,10 +1,20 @@
 <p align="center"><img src="krg-robot.png" width="124" alt="KRG BOT"></p>
 
-# KRG BOT · Telegram 机器人操作指南
+# KRG BOT · Telegram 群管机器人、全能机器人等 9 款机器人的使用指南
+
+**简体中文** · [繁體中文（香港）](languages/zh-HK.md) · [繁體中文（台灣）](languages/zh-TW.md) · [English](README.en.md) · [Русский](languages/ru.md) · [Tiếng Việt](languages/vi.md) · [ไทย](languages/th.md) · [Bahasa Indonesia](languages/id.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [Português](languages/pt.md) · [Türkçe](languages/tr.md) · [العربية](languages/ar.md) · [हिन्दी](languages/hi.md)
 
 [English guide](README.en.md) · [访问官网](https://krgbot.com/?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=home) · [在 Telegram 创建机器人](https://t.me/KRGBOT) · [查看套餐价格](https://krgbot.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=pricing)
 
 用 Telegram 和网页后台就能搭建自己的机器人，无需编程。比如，让客服在群里回复客户私聊，让新成员通过验证后再发言，或让店铺自动交付数字商品。
+
+## Telegram 群管机器人和全能机器人怎么选？
+
+[群管机器人](https://krgbot.com/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-CN_community_compare) — 群里经常出现广告，先选群管机器人。在测试群让普通成员完成入群验证，再分别发送一条正常消息和一个测试关键词，核对拦截结果。
+
+[全能机器人](https://krgbot.com/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-CN_support_compare) — 如果还要分配客服会话、审核团队账目或运营频道，选全能机器人。先用两个账号测试咨询和回复，再逐项开放其他权限。
+
+[群管权限与防广告测试表](guides/telegram-group-moderation-bot.md) · [全能机器人团队分工示例](guides/telegram-all-in-one-bot.md)
 
 ## 我需要哪款 TG 机器人？
 

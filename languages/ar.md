@@ -1,0 +1,79 @@
+# KRG BOT · أنشئ بوتك الخاص على تيليجرام
+
+[简体中文](../README.md) · [繁體中文（香港）](../languages/zh-HK.md) · [繁體中文（台灣）](../languages/zh-TW.md) · [English](../README.en.md) · [Русский](../languages/ru.md) · [Tiếng Việt](../languages/vi.md) · [ไทย](../languages/th.md) · [Bahasa Indonesia](../languages/id.md) · [日本語](../languages/ja.md) · [한국어](../languages/ko.md) · [Español](../languages/es.md) · [Français](../languages/fr.md) · [Português](../languages/pt.md) · [Türkçe](../languages/tr.md) · **العربية** · [हिन्दी](../languages/hi.md)
+
+[KRG BOT](https://krgbot.com/intl/ar?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_home_product) · [إنشاء بوت](https://t.me/KRGBOT)
+
+تواصل مع العملاء وتحقّق من الأعضاء وتابع حساباتك وأرسل الرموز تلقائيًا.
+
+## أيهما أنسب لمجموعتك على تيليجرام، بوت الإشراف أم البوت الشامل؟
+
+[بوت الإشراف على المجموعات](https://krgbot.com/intl/ar/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_community_compare) — لتصفية الرسائل المزعجة، ابدأ ببوت الإشراف. اطلب من عضو عادي إكمال التحقق ثم إرسال رسالتين، إحداهما عادية والأخرى تحتوي على كلمة الاختبار، وقارن النتيجتين.
+
+[البوت الشامل](https://krgbot.com/intl/ar/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_support_compare) — اختر البوت الشامل إذا كان الفريق يتولى أيضًا دعم العملاء أو إدارة الحسابات أو النشر في القنوات. اختبر السؤال والرد بحسابين قبل منح صلاحيات إضافية.
+
+## المنتجات
+
+### [البوت ثنائي الاتجاه](https://krgbot.com/intl/ar/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_twoway_product)
+
+معالجة محادثات العملاء في المحادثات الخاصة، أو مجموعات الدعم أو لوحة التحكم على شبكة الإنترنت. إدارة الردود، وتصاريح الفريق، ورسائل الترحيب، ولوحات مفاتيح مخصصة. كل بوت يحافظ على بيانات العملاء وبيانات الأعمال التجارية منفصلة.
+
+وبدون مجموعة دعم، يمكن للمالك أن يرد مباشرة على إخطار العميل على انفراد. بعد ربط مجموعة، الرد على الرسالة المقتبسة أو في موضوع العميل. ويمكنك أيضا استخدام صندوق البريد الوارد على شبكة الإنترنت.
+
+### [بوت الإشراف على المجموعات](https://krgbot.com/intl/ar/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_community_product)
+
+إنشاء عمليات التحقق من القبول، ورسائل الترحيب، ومرشحات الكلمات الرئيسية، ووقف التشغيل للمجموعات Telegram. جعل البوت مدير مجموعة، ثم تكوين القواعد والتحقق من تسليم الإعلانات في الدردشة الخاصة أو على شبكة الإنترنت.
+
+ربط المجموعات والتحقق من الصلاحيات.
+
+### [البوت الشامل](https://krgbot.com/intl/ar/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_support_product)
+
+إدارة الدعم، وحفظ الدفاتر، وتسديد الجوائز المجانية، والقنوات والعمليات في بوت واحد على Telegram والشبكة. ويتوقف الوصول على الوحدات المعمول بها وعلى تصاريح الأعضاء.
+
+الرد على استفسارات العملاء الخاصة في مجموعة الدعم المرتبطة أو صندوق البريد الوارد على شبكة الإنترنت.
+
+### [بوت الحسابات](https://krgbot.com/intl/ar/bots/bookkeeping?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_bookkeeping_product)
+
+تسجيل إيرادات ونفقات المجموعة حسب الاسم. انظر دفاتر الأستاذ وإدارة الإذن وإعدادات البوت في لوحة متابعة مخصصة.
+
+تسجيل الإيرادات والمصروفات والأسماء والملاحظات. حساب المبالغ قبل التسجيل إذا لزم الأمر.
+
+### [بوت العرض والطلب](https://krgbot.com/intl/ar/bots/supply?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_supply_product)
+
+تقديم إعلانات العرض والطلب في Telegram. إدارة النماذج والقواعد والاستعراضات والتسليمات والرسائل على الإنترنت. ويدير كل بوت المستخدمين والمدفوعات بشكل منفصل.
+
+اتبع نموذج التقديم، وأضف وسائط أو أزرار وصلات إذا كان ذلك متاحاً، ثم انظر وتقديم.
+
+### [بوت المجموعات المخصصة](https://krgbot.com/intl/ar/yiitd?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_yiitd_product)
+
+أدِر مجموعات العمل والمورّدين والمشترين وتأكيدات المعاملات ورسائل المجموعات عبر بوت Telegram مخصص ولوحة تحكم على الويب.
+
+وضع نماذج مجموعات الأعمال التجارية، والعناوين، والصور، وإذن الموظفين.
+
+### [بوت تسجيل الأعمال](https://krgbot.com/intl/ar/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_filing_product)
+
+إدارة حدود الإبلاغ، والموظفين والأوامر حسب المجموعة. استعراض ونشر التقارير، والحصول على تأكيد العميل وتتبع الإنجاز أو الإلغاء من قبل الطرفين. والحدود هي سجلات محاسبية فقط. ولا تحتفظ بأي أموال أو تنقلها.
+
+تحديد رقم المجموعة، والعملة، وطريقة التسوية، والحد الأقصى، وحالة التنشيط. التحقق من الكميات المستخدمة والمتاحة.
+
+### [بوت التحقق من المجموعات](https://krgbot.com/intl/ar/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_groupguard_product)
+
+إدارة تصاريح المجموعة، والكلمات الرئيسية، والتحية، والترتيبات المسبقة المشتركة وفتح الجلسة وإغلاقها على Telegram والشبكة. ويتوقف الوصول إلى هذه البرامج على أذون المالك والمدير.
+
+تحديد المطابقة الدقيقة أو الجزئية للكلمات الرئيسية، والردود المتعددة، والأدوار المؤهلة وحالة التنشيط.
+
+### [بوت متجر بطاقات](https://krgbot.com/intl/ar/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_card_shop_product)
+
+تصفح في Telegram وادفع في المتصفح. أدر الفئات والتسليم والمخزون.
+
+استخدم بوتًا مستقلًا لكل متجر.
+
+## ابدأ
+
+1. راجع الميزات والأدلة والباقات المناسبة لعملك.
+2. انتقل إلى البوت الرئيسي للإنشاء أو الشراء أو التجديد.
+3. ادخل عبر منتجك لضبط الإعدادات وإدارة العمل اليومي.
+
+احتفظ بالرموز Token والمفاتيح سراً. أرسل Token فقط في المحادثة الخاصة بالبوت الرئيسي؛ استخدم مفتاح نسختك للدخول من الويب.
+
+[عرض البوتات](https://krgbot.com/intl/ar?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_home_end)
