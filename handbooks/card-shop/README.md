@@ -1,10 +1,16 @@
-# Telegram 发卡机器人 · 操作指南
+# Telegram 发卡机器人 · 商品库存、自动发卡与订单查询
 
 **简体中文** · [English](languages/en.md) · [العربية](languages/ar.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [हिन्दी](languages/hi.md) · [Bahasa Indonesia](languages/id.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Português](languages/pt.md) · [Русский](languages/ru.md) · [ไทย](languages/th.md) · [Türkçe](languages/tr.md) · [Tiếng Việt](languages/vi.md) · [繁體中文（香港）](languages/zh-HK.md) · [繁體中文（台灣）](languages/zh-TW.md)
 
 通过 Telegram 展示商品，在网页商家后台管理分类、卡密库存、订单、发货和店铺余额。
 
 [产品官网](https://krgbot.com/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+
+## 商品已录入，买家却找不到
+
+1. 管理员私聊自己的机器人发送 `/admin`，确认店铺名称。检查商品所在分类、上架状态及对应规格的可用库存。
+2. 用测试账号发送 `/start`，按买家看到的分类进入商品详情，核对说明、价格与交付方式。演练到此即可，无需付款。
+3. 如果是付款后未收到商品，按订单编号核对支付回执与交付记录。不要在群聊或公开截图里展示真实卡密。
 
 ## 怎样检查数字商品交付准备情况？
 
