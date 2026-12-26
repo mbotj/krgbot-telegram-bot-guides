@@ -1,6 +1,6 @@
 <p align="center"><img src="krg-robot.png" width="124" alt="KRG BOT"></p>
 
-# KRG BOT · Telegram 群管机器人、全能机器人等 9 款机器人的使用指南
+# KRG BOT · 9 款 Telegram 机器人的选型与操作指南
 
 **简体中文** · [繁體中文（香港）](languages/zh-HK.md) · [繁體中文（台灣）](languages/zh-TW.md) · [English](README.en.md) · [Русский](languages/ru.md) · [Tiếng Việt](languages/vi.md) · [ไทย](languages/th.md) · [Bahasa Indonesia](languages/id.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [Português](languages/pt.md) · [Türkçe](languages/tr.md) · [العربية](languages/ar.md) · [हिन्दी](languages/hi.md)
 
@@ -8,13 +8,25 @@
 
 用 Telegram 和网页后台就能搭建自己的机器人，无需编程。比如，让客服在群里回复客户私聊，让新成员通过验证后再发言，或让店铺自动交付数字商品。
 
-## Telegram 群管机器人和全能机器人怎么选？
+## 供需机器人和专群机器人怎么选？
 
-[群管机器人](https://krgbot.com/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-CN_community_compare) — 群里经常出现广告，先选群管机器人。在测试群让普通成员完成入群验证，再分别发送一条正常消息和一个测试关键词，核对拦截结果。
+看你想把什么交给机器人处理。**一条稿件要发到多个频道**，选供需机器人。**一套设置要给多个群使用**，选专群机器人。
 
-[全能机器人](https://krgbot.com/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-CN_support_compare) — 如果还要分配客服会话、审核团队账目或运营频道，选全能机器人。先用两个账号测试咨询和回复，再逐项开放其他权限。
+| 你要完成的事 | 先试这一步 |
+| --- | --- |
+| [供需机器人 · 投稿审核](guides/telegram-listings-bot.md) | 投稿人在私聊发送 `/submission` 查看进度。管理员按目标频道核对投递结果。 |
+| [专群机器人 · 业务组与改名](guides/telegram-business-groups-bot.md) | 在测试业务组关联目标群。改名时把指令和新群名放在同一条消息的两行里。 |
 
-[群管权限与防广告测试表](guides/telegram-group-moderation-bot.md) · [全能机器人团队分工示例](guides/telegram-all-in-one-bot.md)
+例如，发布一条招聘信息，先核对审核状态、发布频道和展示时长。如果要给几个项目群分别安排负责人、统一欢迎语，则先核对业务组和群 ID。
+
+## Telegram 群管机器人和全能机器人有什么区别？
+
+| 管理目标 | 如何验证设置生效 |
+| --- | --- |
+| [群管机器人 · 入群验证和防广告](guides/telegram-group-moderation-bot.md) | 用普通成员账号完成验证，再分别发送正常消息和测试关键词。检查只有测试词触发拦截。 |
+| [全能机器人 · 客服、记账和频道分工](guides/telegram-all-in-one-bot.md) | 让客服回复一条测试咨询，核对客服、记账员和频道编辑能打开哪些模块。 |
+
+只想管理入群、禁言和广告，先看[群管机器人权限说明](https://krgbot.com/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-CN_community_compare)。同一团队还要处理私聊、账本和频道，再看[全能机器人的团队设置](https://krgbot.com/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-CN_support_compare)。
 
 ## 9 款 Telegram 机器人怎么选？
 
@@ -36,11 +48,10 @@
 
 **双向和全能怎么选？** 只需要多人客服，先用双向。客服团队还要管群、记账、运营频道，再考虑全能。
 
-## 供需、专群、报备和发卡有什么区别？
+## 报备、记账和发卡怎么选？
 
-- 想让用户投稿、管理员审核、频道定时下架，选**供需机器人**。
-- 需要给多个群套用同一套业务组设置，或在群内按指令改名，选**专群机器人**。
-- 需要按订单号核对双方确认进度，选**报备机器人**。只想查收入、支出和备注时，选**记账机器人**。
+- 需要按订单号核对双方确认进度，选**报备机器人**。
+- 想按姓名或备注查群收支，选**记账机器人**。
 - 需要按商品规格管理库存、核对订单交付，选**发卡机器人**。
 
 ## 第一次免费创建 Telegram 机器人
