@@ -8,6 +8,8 @@
 
 用 Telegram 和网页后台就能搭建自己的机器人，无需编程。比如，让客服在群里回复客户私聊，让新成员通过验证后再发言，或让店铺自动交付数字商品。
 
+**[下载 Telegram 机器人操作速查手册（PDF，10 页）](https://github.com/mbotj/krgbot-telegram-bot-guides/releases/download/quickstart-zh-v1.0/KRG-BOT-Telegram-Quickstart-ZH.pdf)**　每款一页，点击目录选问题，扫码或轻触页底链接查看官网步骤。
+
 **遇到问题？** [私聊不回复、入群后不能发言、专群改名无效等 9 种情况的排查步骤](guides/telegram-bot-troubleshooting.md)
 
 **下载 Excel 模板**　[专群交接台账](https://github.com/mbotj/krg-bot-dedicated-handover/releases/tag/v1.0.0) · [群管规则测试集](https://github.com/mbotj/krg-bot-moderation-test-cases/releases/tag/v1.0.0) · [客服排班表](https://github.com/mbotj/krg-bot-support-roster/releases/tag/v1.0.0) · [发卡库存核对表](https://github.com/mbotj/krg-bot-card-inventory/releases/tag/v1.0.0)
