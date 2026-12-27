@@ -12,6 +12,14 @@ Destek mesajlarını yönetin, üyeleri doğrulayın, hesap tutun ve otomatik ko
 
 [Çok amaçlı bot](https://krgbot.com/intl/tr/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_support_compare) — Ekibiniz müşteri desteği, muhasebe veya kanal yayınlarıyla da ilgileniyorsa çok amaçlı botu seçin. Yeni izinler vermeden önce iki hesapla mesajlaşmayı deneyin.
 
+## [Müşteriye yanıt ulaşmadı mı?](https://krgbot.com/intl/tr/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=tr_twoway#guide)
+
+İkinci bir hesaptan `/start` gönderin, ardından ayrı bir mesajla soru sorun. Destek grubunda doğrudan o mesajı yanıtlayın. Yanıtın yalnızca soruyu soran hesaba bir kez ulaştığını kontrol edin.
+
+## [Doğrulamadan sonra mesaj gönderemiyor musunuz?](https://krgbot.com/intl/tr/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=tr_community#guide)
+
+Test grubunda normal bir üye olarak doğrulamayı tamamlayın. Filtrelenen sözcüğü denemeden önce normal bir mesaj gönderin. İlk mesaj gönderilemiyorsa önce mesaj gönderme izinlerini kontrol edin.
+
 ## Ürünler
 
 ### [Çift yönlü bot](https://krgbot.com/intl/tr/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_twoway_product)

@@ -12,6 +12,14 @@ Layani pelanggan, verifikasi anggota, catat arus kas, dan kirim kode otomatis.
 
 [Bot serbaguna](https://krgbot.com/intl/id/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_support_compare) — Pilih bot serbaguna jika tim juga menangani pelanggan, pembukuan, atau kiriman kanal. Uji percakapan dengan dua akun sebelum memberikan izin tambahan.
 
+## [Pelanggan tidak menerima balasan?](https://krgbot.com/intl/id/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=id_twoway#guide)
+
+Kirim `/start` dari akun kedua, lalu kirim pertanyaan secara terpisah. Di grup layanan pelanggan, balas pesan tersebut. Pastikan hanya akun yang bertanya yang menerima satu balasan.
+
+## [Tidak bisa mengirim pesan setelah verifikasi?](https://krgbot.com/intl/id/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=id_community#guide)
+
+Selesaikan verifikasi sebagai anggota biasa di grup uji. Kirim pesan biasa sebelum mencoba kata kunci yang difilter. Jika pesan pertama tidak terkirim, periksa izin mengirim pesan.
+
 ## Produk
 
 ### [Bot dua arah](https://krgbot.com/intl/id/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_twoway_product)

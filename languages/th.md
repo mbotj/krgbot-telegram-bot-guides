@@ -12,6 +12,14 @@
 
 [บอตอเนกประสงค์](https://krgbot.com/intl/th/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=th_support_compare) — หากทีมต้องตอบลูกค้า ทำบัญชี หรือโพสต์ในช่องด้วย ให้เลือกบอตอเนกประสงค์ ลองใช้สองบัญชีทดสอบการถามตอบก่อนเพิ่มสิทธิ์
 
+## [ลูกค้าไม่ได้รับคำตอบใช่ไหม](https://krgbot.com/intl/th/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=th_twoway#guide)
+
+ใช้บัญชีที่สองส่ง `/start` แล้วส่งคำถามแยกอีกข้อความ ในกลุ่มบริการลูกค้าให้ตอบกลับข้อความนั้นโดยตรง ตรวจสอบว่ามีเพียงบัญชีที่ถามเท่านั้นที่ได้รับคำตอบหนึ่งครั้ง
+
+## [ยืนยันตัวแล้วแต่ยังส่งข้อความไม่ได้ใช่ไหม](https://krgbot.com/intl/th/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=th_community#guide)
+
+ยืนยันตัวในกลุ่มทดสอบด้วยบัญชีสมาชิกทั่วไป ลองส่งข้อความปกติก่อนทดสอบคำที่ตั้งให้กรอง หากส่งข้อความแรกไม่ได้ ให้ตรวจสอบสิทธิ์การส่งข้อความก่อน
+
 ## ผลิตภัณฑ์
 
 ### [บอตสองทาง](https://krgbot.com/intl/th/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=th_twoway_product)

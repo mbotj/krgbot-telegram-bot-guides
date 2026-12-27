@@ -12,6 +12,14 @@ Hỗ trợ khách hàng, xác minh thành viên, ghi thu chi và tự động g�
 
 [Bot đa năng](https://krgbot.com/intl/vi/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=vi_support_compare) — Chọn bot đa năng nếu nhóm còn chăm sóc khách hàng, ghi sổ hoặc đăng bài lên kênh. Dùng hai tài khoản thử gửi và trả lời tin nhắn trước khi cấp thêm quyền.
 
+## [Khách không nhận được phản hồi?](https://krgbot.com/intl/vi/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=vi_twoway#guide)
+
+Dùng tài khoản thứ hai gửi `/start` rồi gửi riêng một câu hỏi. Trong nhóm hỗ trợ, trả lời đúng tin nhắn đó. Kiểm tra xem chỉ tài khoản đặt câu hỏi nhận được phản hồi đúng một lần hay không.
+
+## [Đã xác minh mà vẫn không gửi được tin nhắn?](https://krgbot.com/intl/vi/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=vi_community#guide)
+
+Trong nhóm thử nghiệm, hãy xác minh với tư cách thành viên thường. Gửi tin nhắn bình thường trước khi thử từ khóa bị lọc. Nếu tin đầu tiên không gửi được, hãy kiểm tra quyền gửi tin.
+
 ## Sản phẩm
 
 ### [Bot hai chiều](https://krgbot.com/intl/vi/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=vi_twoway_product)

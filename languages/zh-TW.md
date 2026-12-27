@@ -12,6 +12,14 @@
 
 [全能機器人](https://krgbot.com/intl/zh-TW/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-TW_support_compare) — 如果還要分派客服對話、核對團隊帳目或經營頻道，可以選全能機器人。先用兩個帳號測試收發訊息，再依職務設定權限。
 
+## [客戶收不到回覆？](https://krgbot.com/intl/zh-TW/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=zh-TW_twoway#guide)
+
+用另一個帳號傳送 `/start`，再另外傳一則詢問。到客服群組引用該訊息回覆，確認只有提問的帳號收到一次回覆。
+
+## [新成員通過驗證後還是無法發言？](https://krgbot.com/intl/zh-TW/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=zh-TW_community#guide)
+
+在測試群組用一般成員帳號完成驗證，先傳送普通訊息，再測試關鍵字。若第一則也無法送出，請先檢查發言權限。
+
 ## 機器人產品
 
 ### [雙向機器人](https://krgbot.com/intl/zh-TW/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-TW_twoway_product)

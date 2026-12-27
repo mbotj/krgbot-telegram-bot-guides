@@ -12,6 +12,14 @@ Atenda clientes, verifique membros, registe receitas e despesas e automatize o e
 
 [Bot universal](https://krgbot.com/intl/pt/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=pt_support_compare) — Escolha o bot multifunções se a equipa também atende clientes, mantém a contabilidade ou publica no canal. Teste uma conversa com duas contas antes de conceder mais permissões.
 
+## [O cliente não recebeu a resposta?](https://krgbot.com/intl/pt/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=pt_twoway#guide)
+
+Use outra conta para enviar `/start` e faça uma pergunta em uma mensagem separada. No grupo de atendimento, responda àquela mensagem. Confira se apenas a conta que fez a pergunta recebeu uma única resposta.
+
+## [Não consegue enviar mensagens após a verificação?](https://krgbot.com/intl/pt/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=pt_community#guide)
+
+Conclua a verificação como membro comum em um grupo de teste. Envie uma mensagem normal antes de testar uma palavra filtrada. Se a primeira mensagem não sair, verifique as permissões de envio.
+
 ## Produtos
 
 ### [Bot bidirecional](https://krgbot.com/intl/pt/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=pt_twoway_product)

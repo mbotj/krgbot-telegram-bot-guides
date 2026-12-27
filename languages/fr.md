@@ -12,6 +12,14 @@ Gérez le support, vérifiez les membres, suivez vos comptes et automatisez l’
 
 [Bot universel](https://krgbot.com/intl/fr/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=fr_support_compare) — Si l’équipe gère aussi les demandes des clients, les comptes ou les publications du canal, choisissez le bot tout-en-un. Testez un échange avec deux comptes avant d’élargir les droits.
 
+## [Le client ne reçoit pas votre réponse ?](https://krgbot.com/intl/fr/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=fr_twoway#guide)
+
+Avec un deuxième compte, envoyez `/start` puis posez une question dans un message distinct. Dans le groupe d’assistance, répondez à ce message précis. Vérifiez que seul le compte qui a posé la question reçoit la réponse, une seule fois.
+
+## [Impossible d’écrire après la vérification ?](https://krgbot.com/intl/fr/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=fr_community#guide)
+
+Dans un groupe de test, passez la vérification en tant que simple membre. Envoyez un message ordinaire avant de tester un mot filtré. Si le premier message ne part pas, vérifiez les droits d’envoi.
+
 ## Produits
 
 ### [Bot bidirectionnel](https://krgbot.com/intl/fr/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=fr_twoway_product)

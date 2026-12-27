@@ -12,6 +12,14 @@
 
 [多機能ボット](https://krgbot.com/intl/ja/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_support_compare) — 問い合わせ対応や帳簿管理、チャンネル投稿も同じチームが担う場合は多機能ボットを選びます。権限を追加する前に、2つのアカウントで質問と返信を試してください。
 
+## [お客様に返信が届かないときは？](https://krgbot.com/intl/ja/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=ja_twoway#guide)
+
+別のアカウントで `/start` を送った後、質問を別のメッセージで送ります。サポートグループでその質問に返信し、質問したアカウントにだけ返信が1件届くか確認します。
+
+## [認証後も発言できないときは？](https://krgbot.com/intl/ja/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=ja_community#guide)
+
+テストグループで一般メンバーとして認証を済ませ、禁止ワードを試す前に通常のメッセージを送ります。送信できなければ、まず発言権限を確認します。
+
 ## 製品
 
 ### [双方向ボット](https://krgbot.com/intl/ja/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_twoway_product)

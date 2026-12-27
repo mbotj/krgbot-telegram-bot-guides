@@ -12,6 +12,14 @@
 
 [Универсальный бот](https://krgbot.com/intl/ru/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ru_support_compare) — Если команда ещё ведёт учёт, отвечает клиентам или публикует записи в канале, выберите универсального бота. Проверьте переписку с двух аккаунтов, прежде чем расширять права.
 
+## [Клиент не получил ответ?](https://krgbot.com/intl/ru/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=ru_twoway#guide)
+
+Со второго аккаунта отправьте `/start`, затем отдельным сообщением задайте вопрос. В группе поддержки ответьте именно на него. Ответ должен прийти один раз и только автору вопроса.
+
+## [После проверки нельзя писать в группу?](https://krgbot.com/intl/ru/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=ru_community#guide)
+
+Пройдите проверку в тестовой группе как обычный участник. Сначала отправьте обычное сообщение, затем проверьте фильтр по ключевому слову. Если первое сообщение не отправляется, проверьте права на отправку.
+
 ## Продукты
 
 ### [Двусторонний бот](https://krgbot.com/intl/ru/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ru_twoway_product)

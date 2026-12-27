@@ -12,6 +12,14 @@ Atiende consultas, verifica miembros, lleva las cuentas y automatiza el envío d
 
 [Bot universal](https://krgbot.com/intl/es/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=es_support_compare) — Elige el bot todo en uno si el equipo también atiende consultas, lleva las cuentas o publica en canales. Prueba una conversación con dos cuentas antes de conceder más permisos.
 
+## [¿El cliente no recibe la respuesta?](https://krgbot.com/intl/es/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=es_twoway#guide)
+
+Desde otra cuenta, envía `/start` y luego una pregunta en un mensaje aparte. En el grupo de soporte, responde a ese mensaje. Comprueba que solo la cuenta que preguntó reciba una única respuesta.
+
+## [¿No puedes escribir después de la verificación?](https://krgbot.com/intl/es/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=es_community#guide)
+
+Completa la verificación como miembro sin permisos de administración en un grupo de prueba. Envía un mensaje normal antes de probar una palabra filtrada. Si no puedes enviar el primero, revisa los permisos de envío.
+
 ## Productos
 
 ### [Bot bidireccional](https://krgbot.com/intl/es/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=es_twoway_product)

@@ -12,6 +12,14 @@
 
 [बहुउद्देश्यीय बॉट](https://krgbot.com/intl/hi/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=hi_support_compare) — अगर टीम ग्राहक सहायता, हिसाब-किताब या चैनल पोस्ट भी संभालती है, तो बहुउद्देश्यीय बॉट चुनें। अतिरिक्त अधिकार देने से पहले दो खातों से सवाल भेजकर जवाब जाँचें।
 
+## [ग्राहक को जवाब नहीं मिला?](https://krgbot.com/intl/hi/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=hi_twoway#guide)
+
+दूसरे खाते से `/start` भेजें और फिर अलग संदेश में सवाल पूछें। सहायता समूह में उसी संदेश का जवाब दें। जाँचें कि सिर्फ़ सवाल पूछने वाले खाते को एक ही बार जवाब मिला है।
+
+## [सत्यापन के बाद भी संदेश नहीं भेज पा रहे हैं?](https://krgbot.com/intl/hi/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=hi_community#guide)
+
+परीक्षण समूह में सामान्य सदस्य के तौर पर सत्यापन पूरा करें। फ़िल्टर किए गए शब्द को आज़माने से पहले एक सामान्य संदेश भेजें। अगर पहला संदेश भी नहीं जाता है, तो पहले संदेश भेजने की अनुमति जाँचें।
+
 ## उत्पाद
 
 ### [द्विदिश बॉट](https://krgbot.com/intl/hi/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=hi_twoway_product)

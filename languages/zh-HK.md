@@ -12,6 +12,14 @@
 
 [全能機械人](https://krgbot.com/intl/zh-HK/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-HK_support_compare) — 如需分派客服對話、核對團隊帳目或管理頻道，可選全能機械人。先用兩個帳戶測試收發訊息，再按職責授權。
 
+## [客戶收不到回覆？](https://krgbot.com/intl/zh-HK/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=zh-HK_twoway#guide)
+
+用另一個帳戶在 `/start` 後另發一條查詢。在客服群組引用該訊息回覆，並確認只有發出查詢的帳戶收到一次回覆。
+
+## [新成員通過驗證後仍無法發言？](https://krgbot.com/intl/zh-HK/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=zh-HK_community#guide)
+
+在測試群組用普通成員帳戶完成驗證，先傳送一般訊息，再測試關鍵字。若第一條也發不出，請先檢查發言權限。
+
 ## 機械人產品
 
 ### [雙向機械人](https://krgbot.com/intl/zh-HK/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-HK_twoway_product)

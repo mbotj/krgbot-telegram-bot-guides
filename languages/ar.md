@@ -12,6 +12,14 @@
 
 [البوت الشامل](https://krgbot.com/intl/ar/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_support_compare) — اختر البوت الشامل إذا كان الفريق يتولى أيضًا دعم العملاء أو إدارة الحسابات أو النشر في القنوات. اختبر السؤال والرد بحسابين قبل منح صلاحيات إضافية.
 
+## [لم يصل الرد إلى العميل؟](https://krgbot.com/intl/ar/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=ar_twoway#guide)
+
+أرسل `/start` من حساب آخر، ثم اطرح سؤالًا في رسالة منفصلة. في مجموعة الدعم، استخدم خيار الرد على تلك الرسالة تحديدًا. تأكد من وصول الرد مرة واحدة إلى الحساب الذي طرح السؤال وحده.
+
+## [لا يمكنك إرسال الرسائل بعد التحقق؟](https://krgbot.com/intl/ar/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=ar_community#guide)
+
+أكمل التحقق بصفتك عضوًا عاديًا في مجموعة تجريبية. أرسل رسالة عادية قبل تجربة كلمة خاضعة للتصفية. إذا تعذر إرسال الرسالة الأولى، فتحقق من أذونات الإرسال.
+
 ## المنتجات
 
 ### [البوت ثنائي الاتجاه](https://krgbot.com/intl/ar/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_twoway_product)

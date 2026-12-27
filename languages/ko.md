@@ -12,6 +12,14 @@
 
 [올인원 봇](https://krgbot.com/intl/ko/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ko_support_compare) — 고객 상담과 장부 관리, 채널 게시까지 한 팀에서 맡는다면 올인원 봇을 선택하세요. 권한을 추가하기 전에 계정 두 개로 문의와 답변을 테스트하세요.
 
+## [고객이 답변을 받지 못했나요?](https://krgbot.com/intl/ko/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=ko_twoway#guide)
+
+다른 계정으로 `/start` 명령을 보낸 뒤 질문을 따로 보내세요. 상담 그룹에서 해당 메시지에 답장하고 질문한 계정에만 답장이 한 번 오는지 확인하세요.
+
+## [인증 후에도 메시지를 보낼 수 없나요?](https://krgbot.com/intl/ko/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=ko_community#guide)
+
+테스트 그룹에서 일반 회원으로 인증한 뒤 필터 키워드보다 먼저 일반 메시지를 보내세요. 첫 메시지도 보낼 수 없다면 발언 권한부터 확인하세요.
+
 ## 제품
 
 ### [양방향 봇](https://krgbot.com/intl/ko/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ko_twoway_product)
