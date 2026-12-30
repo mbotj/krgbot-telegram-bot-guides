@@ -34,6 +34,8 @@
 
 只想管理入群、禁言和广告，先看[群管机器人权限说明](https://krgbot.com/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-CN_community_compare)。同一团队还要处理私聊、账本和频道，再看[全能机器人的团队设置](https://krgbot.com/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-CN_support_compare)。
 
+准备上线前，可以用[三条测试消息核对客服转接与群管拦截](https://yimadui.com/guide/telegram-support-or-group-bot?utm_source=github&utm_medium=referral&utm_campaign=krgbot_readme)，分别检查私聊回复、正常发言和关键词匹配。
+
 ## 9 款 Telegram 机器人怎么选？
 
 点击机器人名称查看配置示例和检查方法。已有机器人可以直接打开对应的官网指南。
