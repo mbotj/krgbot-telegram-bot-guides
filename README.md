@@ -83,3 +83,6 @@
 > 请勿在 GitHub、群聊或求助截图中公开机器人 Token、管理密钥、客户信息或商品卡密。本仓库只提供 KRG BOT 产品使用文档。
 
 [官方频道](https://t.me/KrgNova) · [官方群组](https://t.me/KRGClub) · [商务合作](https://t.me/duyuesheng)
+
+
+[星轨精选 · 使用指南](flowkit/guides.md)
