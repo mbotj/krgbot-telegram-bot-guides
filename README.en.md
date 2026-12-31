@@ -12,11 +12,11 @@ Set up a Telegram bot without writing code. Choose a task, configure your bot in
 
 [Universal bot](https://krgbot.com/intl/en/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=en_support_compare) — Choose the all-in-one bot if the same team also handles support, bookkeeping or channel posts. Test a private question and reply with two accounts before granting other permissions.
 
-## [Why didn’t the customer get my reply?](https://krgbot.com/intl/en/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=en_twoway#guide)
+## [Why didn’t the customer get my reply?](https://krgbot.com/intl/en/bots/twoway/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=en_twoway#reply-diagnosis)
 
 Use a second account to send `/start`, then send a separate question. In the support group, reply to that specific message. Only the account that asked should receive a single reply.
 
-## [Can’t post after verifying?](https://krgbot.com/intl/en/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=en_community#guide)
+## [Can’t post after verifying?](https://krgbot.com/intl/en/bots/community/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=en_community#join-verification)
 
 Complete verification as a regular member in a test group. Send a normal message before trying a filter keyword. If the first message won’t send, check posting permissions first.
 

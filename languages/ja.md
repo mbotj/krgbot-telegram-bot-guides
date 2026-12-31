@@ -12,11 +12,11 @@
 
 [多機能ボット](https://krgbot.com/intl/ja/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_support_compare) — 問い合わせ対応や帳簿管理、チャンネル投稿も同じチームが担う場合は多機能ボットを選びます。権限を追加する前に、2つのアカウントで質問と返信を試してください。
 
-## [お客様に返信が届かないときは？](https://krgbot.com/intl/ja/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=ja_twoway#guide)
+## [お客様に返信が届かないときは？](https://krgbot.com/intl/ja/bots/twoway/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=ja_twoway#reply-diagnosis)
 
 別のアカウントで `/start` を送った後、質問を別のメッセージで送ります。サポートグループでその質問に返信し、質問したアカウントにだけ返信が1件届くか確認します。
 
-## [認証後も発言できないときは？](https://krgbot.com/intl/ja/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=ja_community#guide)
+## [認証後も発言できないときは？](https://krgbot.com/intl/ja/bots/community/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=ja_community#join-verification)
 
 テストグループで一般メンバーとして認証を済ませ、禁止ワードを試す前に通常のメッセージを送ります。送信できなければ、まず発言権限を確認します。
 
@@ -26,7 +26,7 @@
 
 プライベートチャット、サポートグループ、ウェブダッシュボードで顧客の会話を扱う。返信、チームの権限、歓迎メッセージ、カスタムキーボードを管理します。各ボットは顧客とビジネスデータを分離して保持する。
 
-[操作ガイド](https://github.com/mbotj/telegram-two-way-bot-guide/blob/main/languages/ja.md)
+[操作ガイド](https://github.com/mbotj/telegram-two-way-bot-guide/blob/main/languages/ja.md) · [最初の顧客メッセージを受信し、返信します](https://krgbot.com/intl/ja/bots/twoway/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_twoway_steps#replies)
 
 支援グループがない場合，オーナは顧客の通知に直接私的に返信できる。グループをリンクした後，引用されたメッセージまたは顧客のトピックに返信する。ウェブインボックスも使えます。
 
@@ -34,7 +34,7 @@
 
 Telegram グループのための入会チェック、歓迎メッセージ、キーワードフィルタ、ミュートを設定します。グループ管理者にすると、ルールを設定し、プライベートチャットやウェブ上での発表の配信をチェックできます。
 
-[操作ガイド](https://github.com/mbotj/telegram-group-moderation-bot-guide/blob/main/languages/ja.md)
+[操作ガイド](https://github.com/mbotj/telegram-group-moderation-bot-guide/blob/main/languages/ja.md) · [ルールをテストし、偽陽性を調べる](https://krgbot.com/intl/ja/bots/community/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_community_steps#group-rule-check)
 
 グループに接続し、権限を確認します。
 
@@ -42,7 +42,7 @@ Telegram グループのための入会チェック、歓迎メッセージ、�
 
 支援、簿記、無料抽選、チャンネル、および操作を Telegram とウェブ上の一つのボットで管理します。アクセスは有効化されたモジュールとメンバーの権限に依存します。
 
-[操作ガイド](https://github.com/mbotj/telegram-all-in-one-bot-guide/blob/main/languages/ja.md)
+[操作ガイド](https://github.com/mbotj/telegram-all-in-one-bot-guide/blob/main/languages/ja.md) · [サポートグループに接続し、アクセスを割り当てる](https://krgbot.com/intl/ja/bots/support/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_support_steps#team-support)
 
 私的な顧客の質問に対しては、リンクされたサポートグループまたはウェブインボックスで回答します。
 
@@ -50,7 +50,7 @@ Telegram グループのための入会チェック、歓迎メッセージ、�
 
 グループの収入と支出を名前で記録する。専用のダッシュボードでレジストリを見て、権限とボットの設定を管理します。
 
-[操作ガイド](https://github.com/mbotj/telegram-bookkeeping-bot-guide/blob/main/languages/ja.md)
+[操作ガイド](https://github.com/mbotj/telegram-bookkeeping-bot-guide/blob/main/languages/ja.md) · [日付または名前で検索しエクスポート](https://krgbot.com/intl/ja/bots/bookkeeping/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_bookkeeping_steps#query-ledger)
 
 収入、支出、名前、メモを記録する。必要なら、記録前に量を計算します。
 
@@ -58,7 +58,7 @@ Telegram グループのための入会チェック、歓迎メッセージ、�
 
 需要・供給の広告を Telegram で提出する。テンプレート、ルール、レビュー、配達、メッセージをオンラインで管理する。各ボットはユーザと支払いを別々に管理する。
 
-[操作ガイド](https://github.com/mbotj/telegram-supply-bot-guide/blob/main/languages/ja.md)
+[操作ガイド](https://github.com/mbotj/telegram-supply-bot-guide/blob/main/languages/ja.md) · [提出要件、審査、費用、期間](https://krgbot.com/intl/ja/bots/supply/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_supply_steps#supply-rules)
 
 提出テンプレートに従い、有効にした場合はメディアまたはリンクボタンを追加し、プレビューして提出します。
 
@@ -66,7 +66,7 @@ Telegram グループのための入会チェック、歓迎メッセージ、�
 
 ビジネスグループ、供給者、買い手、取引確認、グループメッセージを専用のTelegramボットとウェブダッシュボードで管理する。
 
-[操作ガイド](https://github.com/mbotj/telegram-dedicated-group-bot-guide/blob/main/languages/ja.md)
+[操作ガイド](https://github.com/mbotj/telegram-dedicated-group-bot-guide/blob/main/languages/ja.md) · [名前を変更し、代理人を指定し、メンバーを招待します](https://krgbot.com/intl/ja/yiitd/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_yiitd_steps#yiitd-members)
 
 企業グループのテンプレート、住所、画像、スタッフの権限を設定します。
 
@@ -74,7 +74,7 @@ Telegram グループのための入会チェック、歓迎メッセージ、�
 
 グループごとに報告制限、スタッフ、注文を管理します。また，顧客の確認を得て，両者による完了・キャンセルを追跡する。限界は会計記録のみです。資金は保有されず、移動されない。
 
-[操作ガイド](https://github.com/mbotj/telegram-filing-bot-guide/blob/main/languages/ja.md)
+[操作ガイド](https://github.com/mbotj/telegram-filing-bot-guide/blob/main/languages/ja.md) · [注文の準備、プレビュー、公開](https://krgbot.com/intl/ja/bots/filing/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_filing_steps#filing-order)
 
 グループ番号、通貨、決済方法、制限、活性化状態を設定します。使用済みと利用可能な量を確認します。
 
@@ -82,7 +82,7 @@ Telegram グループのための入会チェック、歓迎メッセージ、�
 
 Telegram とウェブ上でグループの権限、キーワード、挨拶、共有プリセット、セッションの開閉を管理します。アクセスは所有者と管理者の権限に依存します。
 
-[操作ガイド](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/ja.md)
+[操作ガイド](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/ja.md) · [グループを登録し、その確認カードを確認します](https://krgbot.com/intl/ja/bots/groupguard/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_groupguard_steps#certificate)
 
 キーワードの完全または部分的な一致、複数回答、有効な役割、活性化状態を設定します。
 
@@ -90,7 +90,7 @@ Telegram とウェブ上でグループの権限、キーワード、挨拶、�
 
 Telegram の個別チャットでショップ残高をチャージし、注文できます。
 
-[操作ガイド](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/ja.md)
+[操作ガイド](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/ja.md) · [商品と在庫](https://krgbot.com/intl/ja/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_card_shop_steps#shop-setup)
 
 店舗ごとに専用ボットを使います。
 

@@ -12,11 +12,11 @@ Layani pelanggan, verifikasi anggota, catat arus kas, dan kirim kode otomatis.
 
 [Bot serbaguna](https://krgbot.com/intl/id/bots/support?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_support_compare) — Pilih bot serbaguna jika tim juga menangani pelanggan, pembukuan, atau kiriman kanal. Uji percakapan dengan dua akun sebelum memberikan izin tambahan.
 
-## [Pelanggan tidak menerima balasan?](https://krgbot.com/intl/id/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=id_twoway#guide)
+## [Pelanggan tidak menerima balasan?](https://krgbot.com/intl/id/bots/twoway/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=id_twoway#reply-diagnosis)
 
 Kirim `/start` dari akun kedua, lalu kirim pertanyaan secara terpisah. Di grup layanan pelanggan, balas pesan tersebut. Pastikan hanya akun yang bertanya yang menerima satu balasan.
 
-## [Tidak bisa mengirim pesan setelah verifikasi?](https://krgbot.com/intl/id/bots/community?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=id_community#guide)
+## [Tidak bisa mengirim pesan setelah verifikasi?](https://krgbot.com/intl/id/bots/community/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_help&utm_content=id_community#join-verification)
 
 Selesaikan verifikasi sebagai anggota biasa di grup uji. Kirim pesan biasa sebelum mencoba kata kunci yang difilter. Jika pesan pertama tidak terkirim, periksa izin mengirim pesan.
 
@@ -26,7 +26,7 @@ Selesaikan verifikasi sebagai anggota biasa di grup uji. Kirim pesan biasa sebel
 
 Mengatur percakapan pelanggan dalam obrolan pribadi, kelompok dukungan atau dashboard web. Urus jawaban, izin tim, pesan selamat datang dan papan ketik tersuai. Setiap bot menyimpan data pelanggan dan bisnis terpisah.
 
-[Panduan penggunaan](https://github.com/mbotj/telegram-two-way-bot-guide/blob/main/languages/id.md)
+[Panduan penggunaan](https://github.com/mbotj/telegram-two-way-bot-guide/blob/main/languages/id.md) · [Terima dan jawab pesan pelanggan pertama](https://krgbot.com/intl/id/bots/twoway/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_twoway_steps#replies)
 
 Tanpa kelompok dukungan, pemilik dapat menjawab secara langsung ke notifikasi pelanggan secara pribadi. Setelah menghubungkan sebuah kelompok, balas ke pesan yang dikutip atau dalam topik pelanggan. Anda juga dapat menggunakan kotak masuk web.
 
@@ -34,7 +34,7 @@ Tanpa kelompok dukungan, pemilik dapat menjawab secara langsung ke notifikasi pe
 
 Tetapkan periksa masuk, pesan selamat datang, filter kata kunci dan muting untuk kelompok Telegram. Buat bot sebagai administrator kelompok, kemudian konfigur aturan dan periksa pengiriman pengumuman dalam obrolan pribadi atau di web.
 
-[Panduan penggunaan](https://github.com/mbotj/telegram-group-moderation-bot-guide/blob/main/languages/id.md)
+[Panduan penggunaan](https://github.com/mbotj/telegram-group-moderation-bot-guide/blob/main/languages/id.md) · [Uji aturan dan selidiki positif palsu](https://krgbot.com/intl/id/bots/community/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_community_steps#group-rule-check)
 
 Sambungkan kelompok dan periksa izin.
 
@@ -42,7 +42,7 @@ Sambungkan kelompok dan periksa izin.
 
 Manajemen dukungan, pembukuan, undian hadiah gratis, saluran dan operasi dalam satu bot di Telegram dan web. Akses tergantung pada modul yang diaktifkan dan izin anggota.
 
-[Panduan penggunaan](https://github.com/mbotj/telegram-all-in-one-bot-guide/blob/main/languages/id.md)
+[Panduan penggunaan](https://github.com/mbotj/telegram-all-in-one-bot-guide/blob/main/languages/id.md) · [Sambungkan kelompok dukungan dan berikan akses](https://krgbot.com/intl/id/bots/support/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_support_steps#team-support)
 
 Jawab pertanyaan pelanggan pribadi di grup dukungan terhubung atau kotak masuk web.
 
@@ -50,7 +50,7 @@ Jawab pertanyaan pelanggan pribadi di grup dukungan terhubung atau kotak masuk w
 
 Catatkan pendapatan dan pengeluaran kelompok dengan nama. Lihat buku besar dan tata izin dan pengaturan bot di dashboard khusus.
 
-[Panduan penggunaan](https://github.com/mbotj/telegram-bookkeeping-bot-guide/blob/main/languages/id.md)
+[Panduan penggunaan](https://github.com/mbotj/telegram-bookkeeping-bot-guide/blob/main/languages/id.md) · [Cari berdasarkan tanggal atau nama dan ekspor](https://krgbot.com/intl/id/bots/bookkeeping/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_bookkeeping_steps#query-ledger)
 
 Catatkan pendapatan, pengeluaran, nama dan catatan. Hitung jumlah sebelum merekam jika diperlukan.
 
@@ -58,7 +58,7 @@ Catatkan pendapatan, pengeluaran, nama dan catatan. Hitung jumlah sebelum mereka
 
 Kirim penawaran dan permintaan iklan di Telegram. Mengurus template, aturan, tinjauan, pengiriman dan pesan online. Setiap bot mengelola pengguna dan pembayaran secara terpisah.
 
-[Panduan penggunaan](https://github.com/mbotj/telegram-supply-bot-guide/blob/main/languages/id.md)
+[Panduan penggunaan](https://github.com/mbotj/telegram-supply-bot-guide/blob/main/languages/id.md) · [Persyaratan pengiriman, tinjauan, harga dan durasi](https://krgbot.com/intl/id/bots/supply/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_supply_steps#supply-rules)
 
 Ikuti template pengiriman, tambahkan media atau tombol tautan jika diaktifkan, lalu pratinjau dan kirim.
 
@@ -66,7 +66,7 @@ Ikuti template pengiriman, tambahkan media atau tombol tautan jika diaktifkan, l
 
 Manage kelompok bisnis, pemasok, pembeli, konfirmasi transaksi dan pesan kelompok di Telegram bot dan dashboard web yang didedikasikan.
 
-[Panduan penggunaan](https://github.com/mbotj/telegram-dedicated-group-bot-guide/blob/main/languages/id.md)
+[Panduan penggunaan](https://github.com/mbotj/telegram-dedicated-group-bot-guide/blob/main/languages/id.md) · [Ubah nama, pilih perwakilan dan undang anggota](https://krgbot.com/intl/id/yiitd/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_yiitd_steps#yiitd-members)
 
 Tetapkan template kelompok bisnis, alamat, gambar dan izin staf.
 
@@ -74,7 +74,7 @@ Tetapkan template kelompok bisnis, alamat, gambar dan izin staf.
 
 Mengurus batas laporan, staf dan pesanan oleh kelompok. Pra-lihat dan terbitkan laporan, mendapatkan konfirmasi pelanggan dan melacak penyelesaian atau pembatalan oleh kedua belah pihak. Batas hanyalah catatan akuntansi. Tidak ada dana yang dipegang atau dipindahkan.
 
-[Panduan penggunaan](https://github.com/mbotj/telegram-filing-bot-guide/blob/main/languages/id.md)
+[Panduan penggunaan](https://github.com/mbotj/telegram-filing-bot-guide/blob/main/languages/id.md) · [Siapkan, pra-lihat dan terbitkan pesanan](https://krgbot.com/intl/id/bots/filing/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_filing_steps#filing-order)
 
 Tetapkan nomor kelompok, mata uang, metode penyelesaian, batas dan status aktivasi. Periksa jumlah yang digunakan dan tersedia.
 
@@ -82,7 +82,7 @@ Tetapkan nomor kelompok, mata uang, metode penyelesaian, batas dan status aktiva
 
 Kelola izin grup, kata kunci, pesan sambutan, prasetel bersama, serta pembukaan dan penutupan sesi di Telegram dan dasbor web. Akses tergantung pada pemilik dan izin administrator.
 
-[Panduan penggunaan](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/id.md)
+[Panduan penggunaan](https://github.com/mbotj/telegram-group-verification-bot-guide/blob/main/languages/id.md) · [Daftarkan sebuah kelompok dan periksa kartu verifikasinya](https://krgbot.com/intl/id/bots/groupguard/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_groupguard_steps#certificate)
 
 Tetapkan kata kunci yang cocok secara akurat atau sebagian, beberapa jawaban, peran yang layak dan status aktivasi.
 
@@ -90,7 +90,7 @@ Tetapkan kata kunci yang cocok secara akurat atau sebagian, beberapa jawaban, pe
 
 Anda dapat mengisi saldo toko dan memesan lewat obrolan pribadi di Telegram.
 
-[Panduan penggunaan](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/id.md)
+[Panduan penggunaan](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/id.md) · [Produk dan stok](https://krgbot.com/intl/id/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_card_shop_steps#shop-setup)
 
 Gunakan bot terpisah untuk tiap toko.
 
