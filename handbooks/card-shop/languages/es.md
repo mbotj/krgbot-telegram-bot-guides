@@ -2,9 +2,9 @@
 
 [简体中文](../README.md) · [English](en.md) · [العربية](ar.md) · **Español** · [Français](fr.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [日本語](ja.md) · [한국어](ko.md) · [Português](pt.md) · [Русский](ru.md) · [ไทย](th.md) · [Türkçe](tr.md) · [Tiếng Việt](vi.md) · [繁體中文（香港）](zh-HK.md) · [繁體中文（台灣）](zh-TW.md)
 
-Consulta productos en Telegram y paga en el navegador. Gestiona categorías, entregas y existencias.
+En el chat privado de Telegram puedes recargar el saldo de la tienda y hacer pedidos.
 
-[Página del producto](https://krgbot.com/intl/es/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_es) · [@KRGBOT](https://t.me/KRGBOT) · [Todos los bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/es.md)
+[Página del producto](https://krgbot.com/intl/es/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_es) · [Guía de uso](https://krgbot.com/intl/es/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=es_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [Todos los bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/es.md)
 
 ## Funciones
 

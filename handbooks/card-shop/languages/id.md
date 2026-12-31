@@ -2,9 +2,9 @@
 
 [简体中文](../README.md) · [English](en.md) · [العربية](ar.md) · [Español](es.md) · [Français](fr.md) · [हिन्दी](hi.md) · **Bahasa Indonesia** · [日本語](ja.md) · [한국어](ko.md) · [Português](pt.md) · [Русский](ru.md) · [ไทย](th.md) · [Türkçe](tr.md) · [Tiếng Việt](vi.md) · [繁體中文（香港）](zh-HK.md) · [繁體中文（台灣）](zh-TW.md)
 
-Pilih di Telegram dan bayar di peramban. Kelola kategori, pengiriman dan stok.
+Anda dapat mengisi saldo toko dan memesan lewat obrolan pribadi di Telegram.
 
-[Halaman produk](https://krgbot.com/intl/id/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_id) · [@KRGBOT](https://t.me/KRGBOT) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
+[Halaman produk](https://krgbot.com/intl/id/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_id) · [Panduan penggunaan](https://krgbot.com/intl/id/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=id_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
 
 ## Fitur
 

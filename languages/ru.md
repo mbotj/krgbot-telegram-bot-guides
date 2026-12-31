@@ -88,11 +88,17 @@
 
 ### [Бот магазина карт](https://krgbot.com/intl/ru/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ru_card_shop_product)
 
-Выбирайте в Telegram и платите в браузере. Управляйте категориями, выдачей и запасами.
+В личном чате Telegram можно пополнить баланс магазина и оформить заказ.
 
 [Руководство](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/ru.md)
 
 Для каждого магазина нужен отдельный бот.
+
+### [Бот оповещений](https://krgbot.com/intl/ru/bots/notify?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ru_notify)
+
+Только кнопка «Я в безопасности» сбрасывает все активные таймеры. По истечении срока сообщение уходит каждому выбранному получателю один раз. — Отсчёт начинается после подтверждения. Начатую отправку не отменить.
+
+[Руководство](https://krgbot.com/intl/ru/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ru_notify_steps)
 
 ## Начать
 

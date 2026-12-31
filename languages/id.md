@@ -88,11 +88,17 @@ Tetapkan kata kunci yang cocok secara akurat atau sebagian, beberapa jawaban, pe
 
 ### [Bot toko kartu](https://krgbot.com/intl/id/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_card_shop_product)
 
-Pilih di Telegram dan bayar di peramban. Kelola kategori, pengiriman dan stok.
+Anda dapat mengisi saldo toko dan memesan lewat obrolan pribadi di Telegram.
 
 [Panduan penggunaan](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/id.md)
 
 Gunakan bot terpisah untuk tiap toko.
+
+### [Bot notifikasi](https://krgbot.com/intl/id/bots/notify?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_notify)
+
+Hanya tombol “Saya aman” yang mengatur ulang semua penghitung aktif. Saat waktu habis pesan dikirim sekali ke setiap penerima pilihan. — Waktu dimulai saat konfirmasi. Pengiriman yang berlangsung tidak bisa dibatalkan.
+
+[Panduan penggunaan](https://krgbot.com/intl/id/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=id_notify_steps)
 
 ## Mulai
 

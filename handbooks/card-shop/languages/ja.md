@@ -2,9 +2,9 @@
 
 [简体中文](../README.md) · [English](en.md) · [العربية](ar.md) · [Español](es.md) · [Français](fr.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · **日本語** · [한국어](ko.md) · [Português](pt.md) · [Русский](ru.md) · [ไทย](th.md) · [Türkçe](tr.md) · [Tiếng Việt](vi.md) · [繁體中文（香港）](zh-HK.md) · [繁體中文（台灣）](zh-TW.md)
 
-Telegram で商品を選び、ブラウザで決済します。 分類、納品方法、在庫を管理します。
+Telegram の個別チャットでショップ残高をチャージし、注文できます。
 
-[製品ページ](https://krgbot.com/intl/ja/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_ja) · [@KRGBOT](https://t.me/KRGBOT) · [ボット一覧](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ja.md)
+[製品ページ](https://krgbot.com/intl/ja/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_ja) · [操作ガイド](https://krgbot.com/intl/ja/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=ja_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [ボット一覧](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ja.md)
 
 ## 主な機能
 

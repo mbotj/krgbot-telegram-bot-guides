@@ -24,4 +24,4 @@
 
 Manage business groups, templates and roles. Use a dedicated test group before changing a shared template. Send the group name command and the new name as two lines of one message.
 
-[All nine bots in English](../README.en.md) · [KRG BOT](https://krgbot.com/)
+[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/)

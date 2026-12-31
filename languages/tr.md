@@ -88,11 +88,17 @@ Kesin veya kısmi anahtar kelime eşleşmesi, çoklu cevaplar, uygun roller ve e
 
 ### [Kart mağazası botu](https://krgbot.com/intl/tr/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_card_shop_product)
 
-Telegram’da inceleyin ve tarayıcıda ödeyin. Kategori, teslimat ve stok yönetimi.
+Telegram özel sohbetinde mağaza bakiyenizi yükleyebilir ve sipariş verebilirsiniz.
 
 [Kullanım kılavuzu](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/tr.md)
 
 Her mağaza için ayrı bot kullanın.
+
+### [Güvenlik kontrol botu](https://krgbot.com/intl/tr/bots/notify?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_notify)
+
+Yalnızca “Güvendeyim” tüm etkin sayaçları sıfırlar. Süre bitince mesaj seçilen her alıcıya bir kez gönderilir. — Onayla süre başlar. Gönderim sırasında geri alınamaz.
+
+[Kullanım kılavuzu](https://krgbot.com/intl/tr/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_notify_steps)
 
 ## Başlayın
 

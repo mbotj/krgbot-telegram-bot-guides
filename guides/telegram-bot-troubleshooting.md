@@ -43,7 +43,7 @@
 
 [查看专群机器人](https://krgbot.com/yiitd) · [核对业务组](https://krgbot.com/yiitd/guide#business-group) · [检查群消息](https://krgbot.com/yiitd/guide#yiitd-messages)
 
-## 其他六种常见情况
+## 其他七种常见情况
 
 | 现象 | 先检查什么 | 具体步骤 |
 | --- | --- | --- |
@@ -53,6 +53,7 @@
 | 记账机器人查不到一笔收支 | 先按日期和所在群查，再加姓名或备注筛选，确认是否已有记录后再处理 | [查询账本](https://krgbot.com/bots/bookkeeping/guide#query-ledger) |
 | 报备机器人订单还在等待确认 | 核对订单编号、双方身份和当前确认进度，避免重复提交 | [报备状态](https://krgbot.com/bots/filing/guide#filing-status) |
 | 发卡机器人显示有货，某个规格却不能下单 | 核对具体规格、上架状态和可用库存，检查时停在下单确认前 | [商品与规格](https://krgbot.com/bots/card_shop/guide#shop-setup) |
+| 通知机器人倒计时没有重置 | 普通聊天和发送 /start 不会重置计时。核对上次点击「我很安全」的时间 | [报平安与超时提醒](telegram-check-in-bot.md) |
 
 ## 记录排查结果
 
@@ -60,4 +61,4 @@
 
 > 时间和时区 ____ ｜ 产品 ____ ｜ 私聊或测试群 ____ ｜ 使用角色 ____ ｜ 操作 ____ ｜ 预期 ____ ｜ 实际 ____ ｜ 是否已还原 ____
 
-[返回 KRG BOT 九款产品与多语言手册](../README.md)
+[返回 KRG BOT 产品目录与多语言手册](../README.md)

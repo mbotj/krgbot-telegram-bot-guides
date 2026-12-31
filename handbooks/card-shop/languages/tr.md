@@ -2,9 +2,9 @@
 
 [简体中文](../README.md) · [English](en.md) · [العربية](ar.md) · [Español](es.md) · [Français](fr.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [日本語](ja.md) · [한국어](ko.md) · [Português](pt.md) · [Русский](ru.md) · [ไทย](th.md) · **Türkçe** · [Tiếng Việt](vi.md) · [繁體中文（香港）](zh-HK.md) · [繁體中文（台灣）](zh-TW.md)
 
-Telegram’da inceleyin ve tarayıcıda ödeyin. Kategori, teslimat ve stok yönetimi.
+Telegram özel sohbetinde mağaza bakiyenizi yükleyebilir ve sipariş verebilirsiniz.
 
-[Ürün sayfası](https://krgbot.com/intl/tr/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_tr) · [@KRGBOT](https://t.me/KRGBOT) · [Tüm botlar](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/tr.md)
+[Ürün sayfası](https://krgbot.com/intl/tr/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_tr) · [Kullanım kılavuzu](https://krgbot.com/intl/tr/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=tr_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [Tüm botlar](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/tr.md)
 
 ## Özellikler
 

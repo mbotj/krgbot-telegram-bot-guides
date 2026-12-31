@@ -6,6 +6,12 @@
 
 [产品官网](https://krgbot.com/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
 
+## 买家需要登录商家后台吗？
+
+买家私聊店铺机器人，在 Telegram 内查看商品、充值并使用店铺余额下单。商家后台用于管理商品和订单。排查时先确认买家打开的是同一家店，再分别核对充值记录和商品订单，避免把余额到账当成订单已交付。
+
+[查看机器人内的购买流程](https://krgbot.com/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=zh_checkout#shop-checkout) · [核对充值和发货](https://krgbot.com/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=zh_payments#shop-payments)
+
 ## 商品已录入，买家却找不到
 
 1. 管理员私聊自己的机器人发送 `/admin`，确认店铺名称。检查商品所在分类、上架状态及对应规格的可用库存。

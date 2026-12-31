@@ -2,9 +2,9 @@
 
 [简体中文](../README.md) · [English](en.md) · [العربية](ar.md) · [Español](es.md) · [Français](fr.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [日本語](ja.md) · [한국어](ko.md) · [Português](pt.md) · [Русский](ru.md) · **ไทย** · [Türkçe](tr.md) · [Tiếng Việt](vi.md) · [繁體中文（香港）](zh-HK.md) · [繁體中文（台灣）](zh-TW.md)
 
-เลือกสินค้าใน Telegram และจ่ายผ่านเบราว์เซอร์ จัดการหมวดหมู่ การส่งมอบ และสต็อก
+ลูกค้าเติมเงินเข้ายอดคงเหลือของร้านและสั่งซื้อในแชตส่วนตัวบน Telegram ได้
 
-[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_th) · [@KRGBOT](https://t.me/KRGBOT) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
+[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_th) · [คู่มือการใช้งาน](https://krgbot.com/intl/th/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=th_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
 
 ## ฟีเจอร์
 

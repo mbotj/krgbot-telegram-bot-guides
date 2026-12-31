@@ -88,11 +88,17 @@ Telegram とウェブ上でグループの権限、キーワード、挨拶、�
 
 ### [カード販売ボット](https://krgbot.com/intl/ja/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_card_shop_product)
 
-Telegram で商品を選び、ブラウザで決済します。 分類、納品方法、在庫を管理します。
+Telegram の個別チャットでショップ残高をチャージし、注文できます。
 
 [操作ガイド](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/ja.md)
 
 店舗ごとに専用ボットを使います。
+
+### [安否通知ボット](https://krgbot.com/intl/ja/bots/notify?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_notify)
+
+「私は無事です」を押した場合のみ、有効な全タイマーがリセットされます。期限を過ぎると選んだ相手に一度だけ送信します。 — 確認すると計時開始。送信中のメッセージは取り消せません。
+
+[操作ガイド](https://krgbot.com/intl/ja/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ja_notify_steps)
 
 ## 始める
 

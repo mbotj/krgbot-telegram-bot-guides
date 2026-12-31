@@ -88,11 +88,17 @@ Chọn sự khớp chính xác hoặc một phần từ khóa, nhiều câu tr�
 
 ### [Bot cửa hàng thẻ](https://krgbot.com/intl/vi/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=vi_card_shop_product)
 
-Xem hàng trên Telegram và thanh toán trong trình duyệt. Quản lý danh mục, giao hàng và tồn kho.
+Bạn có thể nạp tiền vào số dư cửa hàng và đặt hàng qua tin nhắn riêng trên Telegram.
 
 [Hướng dẫn sử dụng](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/vi.md)
 
 Dùng bot riêng cho từng cửa hàng.
+
+### [Bot thông báo](https://krgbot.com/intl/vi/bots/notify?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=vi_notify)
+
+Chỉ nút “Tôi an toàn” đặt lại tất cả bộ đếm đang bật. Hết hạn, tin nhắn được gửi một lần cho mỗi người đã chọn. — Bắt đầu đếm khi xác nhận. Không thể hủy khi đang gửi.
+
+[Hướng dẫn sử dụng](https://krgbot.com/intl/vi/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=vi_notify_steps)
 
 ## Bắt đầu
 

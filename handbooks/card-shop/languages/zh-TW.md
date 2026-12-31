@@ -2,9 +2,9 @@
 
 [简体中文](../README.md) · [English](en.md) · [العربية](ar.md) · [Español](es.md) · [Français](fr.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [日本語](ja.md) · [한국어](ko.md) · [Português](pt.md) · [Русский](ru.md) · [ไทย](th.md) · [Türkçe](tr.md) · [Tiếng Việt](vi.md) · [繁體中文（香港）](zh-HK.md) · **繁體中文（台灣）**
 
-在 Telegram 瀏覽並於瀏覽器結帳。 管理分類、交付方式和庫存。
+買家在 Telegram 私訊商店機器人，儲值後使用商店餘額下單。
 
-[產品網頁](https://krgbot.com/intl/zh-TW/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_zh-TW) · [@KRGBOT](https://t.me/KRGBOT) · [機器人總覽](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-TW.md)
+[產品網頁](https://krgbot.com/intl/zh-TW/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_zh-TW) · [操作指南](https://krgbot.com/intl/zh-TW/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=zh-TW_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [機器人總覽](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-TW.md)
 
 ## 功能介紹
 

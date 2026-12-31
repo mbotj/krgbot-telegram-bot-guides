@@ -24,4 +24,4 @@
 
 Track order status and confirmations from both parties. Check the numeric user ID, currency and available limit in the preview. A request to close an order still needs confirmation. This tool records activity and does not hold or transfer funds.
 
-[All nine bots in English](../README.en.md) · [KRG BOT](https://krgbot.com/)
+[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/)

@@ -88,11 +88,17 @@ Telegram 및 웹에서 그룹 권한, 키워드, 인사말, 공유 사전 설정
 
 ### [카드 판매 봇](https://krgbot.com/intl/ko/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ko_card_shop_product)
 
-Telegram에서 둘러보고 브라우저로 결제합니다. 분류, 전달 방식, 재고를 관리합니다.
+Telegram 개인 채팅에서 상점 잔액을 충전하고 주문할 수 있습니다.
 
 [사용 가이드](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/ko.md)
 
 매장마다 전용 봇을 사용합니다.
+
+### [안전 알림 봇](https://krgbot.com/intl/ko/bots/notify?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ko_notify)
+
+‘저는 안전해요’를 눌러야 활성 타이머가 모두 초기화됩니다. 기한이 지나면 선택한 수신자에게 한 번씩 전송됩니다. — 확인하면 시작합니다. 전송 중에는 취소할 수 없습니다.
+
+[사용 가이드](https://krgbot.com/intl/ko/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ko_notify_steps)
 
 ## 시작하기
 

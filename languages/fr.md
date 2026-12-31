@@ -88,11 +88,17 @@ Définissez la correspondance exacte ou partielle des mots-clés, les réponses 
 
 ### [Bot de boutique de cartes](https://krgbot.com/intl/fr/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=fr_card_shop_product)
 
-Consultez les produits dans Telegram et payez dans le navigateur. Gérez les catégories, les livraisons et les stocks.
+Dans une conversation privée sur Telegram, rechargez votre solde boutique et passez commande.
 
 [Guide d’utilisation](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/fr.md)
 
 Utilisez un bot par boutique.
+
+### [Bot de veille](https://krgbot.com/intl/fr/bots/notify?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=fr_notify)
+
+Seul « Je suis en sécurité » réinitialise tous les délais actifs. À échéance, chaque destinataire choisi reçoit le message une seule fois. — Le délai débute à la confirmation. Un envoi en cours est irréversible.
+
+[Guide d’utilisation](https://krgbot.com/intl/fr/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=fr_notify_steps)
 
 ## Bien démarrer
 

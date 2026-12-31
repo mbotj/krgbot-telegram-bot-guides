@@ -39,4 +39,4 @@
 
 Verify new members and filter spam. Use a test supergroup. Verify that an ordinary member can speak after verification and that only the test keyword triggers moderation.
 
-[All nine bots in English](../README.en.md) · [KRG BOT](https://krgbot.com/)
+[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/)

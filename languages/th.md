@@ -88,11 +88,17 @@
 
 ### [บอตร้านขายบัตร](https://krgbot.com/intl/th/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=th_card_shop_product)
 
-เลือกสินค้าใน Telegram และจ่ายผ่านเบราว์เซอร์ จัดการหมวดหมู่ การส่งมอบ และสต็อก
+ลูกค้าเติมเงินเข้ายอดคงเหลือของร้านและสั่งซื้อในแชตส่วนตัวบน Telegram ได้
 
 [คู่มือการใช้งาน](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/th.md)
 
 ใช้บอตแยกสำหรับแต่ละร้าน
+
+### [บอตแจ้งเตือน](https://krgbot.com/intl/th/bots/notify?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=th_notify)
+
+เฉพาะการกด “ฉันปลอดภัย” จะเริ่มจับเวลาที่เปิดไว้ทั้งหมดใหม่ เมื่อครบกำหนดจะส่งข้อความครั้งเดียวให้ผู้รับแต่ละคนที่เลือก — เริ่มนับเมื่อยืนยัน ยกเลิกระหว่างส่งไม่ได้
+
+[คู่มือการใช้งาน](https://krgbot.com/intl/th/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=th_notify_steps)
 
 ## เริ่มต้น
 

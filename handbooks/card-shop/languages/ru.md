@@ -2,9 +2,9 @@
 
 [简体中文](../README.md) · [English](en.md) · [العربية](ar.md) · [Español](es.md) · [Français](fr.md) · [हिन्दी](hi.md) · [Bahasa Indonesia](id.md) · [日本語](ja.md) · [한국어](ko.md) · [Português](pt.md) · **Русский** · [ไทย](th.md) · [Türkçe](tr.md) · [Tiếng Việt](vi.md) · [繁體中文（香港）](zh-HK.md) · [繁體中文（台灣）](zh-TW.md)
 
-Выбирайте в Telegram и платите в браузере. Управляйте категориями, выдачей и запасами.
+В личном чате Telegram можно пополнить баланс магазина и оформить заказ.
 
-[Страница продукта](https://krgbot.com/intl/ru/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_ru) · [@KRGBOT](https://t.me/KRGBOT) · [Все боты](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ru.md)
+[Страница продукта](https://krgbot.com/intl/ru/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_ru) · [Руководство](https://krgbot.com/intl/ru/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=ru_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [Все боты](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ru.md)
 
 ## Возможности
 

@@ -88,11 +88,17 @@ Telegram में आपूर्ति और मांग विज्ञा�
 
 ### [कार्ड स्टोर बॉट](https://krgbot.com/intl/hi/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=hi_card_shop_product)
 
-Telegram पर देखें और ब्राउज़र में भुगतान करें। श्रेणियाँ, डिलीवरी और स्टॉक संभालें।
+Telegram की निजी चैट में आप स्टोर का बैलेंस बढ़ा सकते हैं और ऑर्डर कर सकते हैं।
 
 [उपयोग गाइड](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/hi.md)
 
 हर दुकान के लिए अलग बॉट रखें।
+
+### [सूचना बॉट](https://krgbot.com/intl/hi/bots/notify?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=hi_notify)
+
+केवल «मैं सुरक्षित हूँ» दबाने से सभी सक्रिय टाइमर रीसेट होते हैं। समय बीतने पर हर चुने हुए व्यक्ति को संदेश एक बार भेजा जाता है। — पुष्टि पर समय शुरू होता है। भेजना शुरू होने के बाद रोक नहीं सकते।
+
+[उपयोग गाइड](https://krgbot.com/intl/hi/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=hi_notify_steps)
 
 ## शुरू करें
 

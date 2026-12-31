@@ -88,11 +88,17 @@
 
 ### [بوت متجر بطاقات](https://krgbot.com/intl/ar/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_card_shop_product)
 
-تصفح في Telegram وادفع في المتصفح. أدر الفئات والتسليم والمخزون.
+يمكنك شحن رصيد المتجر وتقديم طلبك في محادثة خاصة على Telegram.
 
 [دليل الاستخدام](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/ar.md)
 
 استخدم بوتًا مستقلًا لكل متجر.
+
+### [بوت الاطمئنان](https://krgbot.com/intl/ar/bots/notify?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_notify)
+
+فقط الضغط على «أنا بخير» يعيد ضبط كل المؤقتات النشطة. عند انتهاء كل مهلة ترسل الرسالة مرة واحدة لكل مستلم محدد. — يبدأ العداد عند التأكيد ولا يمكن إلغاء الإرسال الجاري.
+
+[دليل الاستخدام](https://krgbot.com/intl/ar/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=ar_notify_steps)
 
 ## ابدأ
 

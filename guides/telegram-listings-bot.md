@@ -24,4 +24,4 @@
 
 Review submissions and publish approved listings. Check the destination ID before publishing. Contributors can use `/submission` to check review status. Approval and delivery are separate steps.
 
-[All nine bots in English](../README.en.md) · [KRG BOT](https://krgbot.com/)
+[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/)

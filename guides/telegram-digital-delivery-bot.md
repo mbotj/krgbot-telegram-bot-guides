@@ -4,7 +4,7 @@
 
 ## 如何检查自动发卡店铺的商品和库存？
 
-商家在后台维护商品、库存与交付方式，买家通过 Telegram 浏览商品。上线前可以先核对商品展示，不用实际下单。
+商家在后台维护商品、库存与交付方式，买家在 Telegram 私聊店铺机器人，用店铺余额下单。上线前可以先核对商品展示，不用实际下单。
 
 ## 第一次配置
 
@@ -24,4 +24,4 @@
 
 Manage a storefront and deliver digital goods. Compare the storefront with the merchant dashboard from a buyer account. Check stock, price and delivery method. Previewing an item does not test payment or delivery.
 
-[All nine bots in English](../README.en.md) · [KRG BOT](https://krgbot.com/)
+[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/)

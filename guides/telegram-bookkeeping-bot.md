@@ -24,4 +24,4 @@
 
 Track income and expenses in a group ledger. In a separate test ledger, check `/help` for the current commands. A sample income of 100 and an expense of 50 should produce two entries and a net change of 50.
 
-[All nine bots in English](../README.en.md) · [KRG BOT](https://krgbot.com/)
+[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/)

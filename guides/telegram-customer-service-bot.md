@@ -24,4 +24,4 @@
 
 Route private messages to a support team. Send a real question after `/start`. Reply to the forwarded message in the correct chat or customer topic and check that the sender gets one reply.
 
-[All nine bots in English](../README.en.md) · [KRG BOT](https://krgbot.com/)
+[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/)

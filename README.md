@@ -1,6 +1,6 @@
 <p align="center"><img src="krg-robot.png" width="124" alt="KRG BOT"></p>
 
-# KRG BOT · 9 款 Telegram 机器人的选型与操作指南
+# KRG BOT · 10 款 Telegram 机器人的选型与操作指南
 
 **简体中文** · [繁體中文（香港）](languages/zh-HK.md) · [繁體中文（台灣）](languages/zh-TW.md) · [English](README.en.md) · [Русский](languages/ru.md) · [Tiếng Việt](languages/vi.md) · [ไทย](languages/th.md) · [Bahasa Indonesia](languages/id.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [Português](languages/pt.md) · [Türkçe](languages/tr.md) · [العربية](languages/ar.md) · [हिन्दी](languages/hi.md)
 
@@ -8,9 +8,11 @@
 
 用 Telegram 和网页后台就能搭建自己的机器人，无需编程。比如，让客服在群里回复客户私聊，让新成员通过验证后再发言，或让店铺自动交付数字商品。
 
-**[下载 Telegram 机器人操作速查手册（PDF，10 页）](https://github.com/mbotj/krgbot-telegram-bot-guides/releases/download/quickstart-zh-v1.0/KRG-BOT-Telegram-Quickstart-ZH.pdf)**　每款一页，点击目录选问题，扫码或轻触页底链接查看官网步骤。
+**按需求直达**　[免费创建机器人](https://krgbot.com/tutorials/telegram-bot-free?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=quick_create) · [客服收不到私聊](guides/telegram-customer-service-bot.md) · [拦截群广告](guides/telegram-group-moderation-bot.md) · [检查发卡库存](guides/telegram-digital-delivery-bot.md) · [设置报平安倒计时](guides/telegram-check-in-bot.md)
 
-**遇到问题？** [私聊不回复、入群后不能发言、专群改名无效等 9 种情况的排查步骤](guides/telegram-bot-troubleshooting.md)
+**[下载 Telegram 机器人操作速查手册（PDF，10 页）](https://github.com/mbotj/krgbot-telegram-bot-guides/releases/download/quickstart-zh-v1.0/KRG-BOT-Telegram-Quickstart-ZH.pdf)**　PDF 收录 9 款机器人，点击目录可跳到对应页面。通知机器人另有[在线教程](guides/telegram-check-in-bot.md)。
+
+**遇到问题？** [私聊不回复、入群后不能发言、专群改名无效等 10 种情况的排查步骤](guides/telegram-bot-troubleshooting.md)
 
 **下载 Excel 模板**　[专群交接台账](https://github.com/mbotj/krg-bot-dedicated-handover/releases/tag/v1.0.0) · [群管规则测试集](https://github.com/mbotj/krg-bot-moderation-test-cases/releases/tag/v1.0.0) · [客服排班表](https://github.com/mbotj/krg-bot-support-roster/releases/tag/v1.0.0) · [发卡库存核对表](https://github.com/mbotj/krg-bot-card-inventory/releases/tag/v1.0.0)
 
@@ -36,7 +38,7 @@
 
 准备上线前，可以用[三条测试消息核对客服转接与群管拦截](https://yimadui.com/guide/telegram-support-or-group-bot?utm_source=github&utm_medium=referral&utm_campaign=krgbot_readme)，分别检查私聊回复、正常发言和关键词匹配。
 
-## 9 款 Telegram 机器人怎么选？
+## 10 款 Telegram 机器人怎么选？
 
 点击机器人名称查看配置示例和检查方法。已有机器人可以直接打开对应的官网指南。
 
@@ -51,6 +53,7 @@
 | [报备机器人](guides/telegram-order-tracking-bot.md) | 订单报备、群额度、双方确认和进度跟踪 | [官网指南](https://krgbot.com/bots/filing/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=order-tracking) · [多语言手册](https://github.com/mbotj/telegram-filing-bot-guide) |
 | [验群机器人](guides/telegram-group-verification-bot.md) | 群资料核验、认证卡片、官方联系方式、欢迎预设 | [官网指南](https://krgbot.com/bots/groupguard/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-verification) · [多语言手册](https://github.com/mbotj/telegram-group-verification-bot-guide) |
 | [发卡机器人](guides/telegram-digital-delivery-bot.md) | 自动发卡、数字商品、库存管理、订单交付 | [官网指南](https://krgbot.com/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=digital-delivery) · [多语言手册](https://github.com/mbotj/telegram-card-shop-bot-guide) |
+| [通知机器人](guides/telegram-check-in-bot.md) | 邀请亲友接收消息、手动报平安、超时发送通知 | [官网指南](https://krgbot.com/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=notify) · [倒计时示例](guides/telegram-check-in-bot.md#什么时候会发出通知) |
 
 **群管和验群怎么选？** 要拦截广告、验证新人，选群管。要让成员核对群名、图片和官方联系方式，选验群。
 

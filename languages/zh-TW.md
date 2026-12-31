@@ -88,11 +88,17 @@
 
 ### [發卡機器人](https://krgbot.com/intl/zh-TW/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-TW_card_shop_product)
 
-在 Telegram 瀏覽並於瀏覽器結帳。 管理分類、交付方式和庫存。
+買家在 Telegram 私訊商店機器人，儲值後使用商店餘額下單。
 
 [操作指南](https://github.com/mbotj/telegram-card-shop-bot-guide/blob/main/languages/zh-TW.md)
 
 每家商店使用獨立機器人。
+
+### [通知機器人](https://krgbot.com/intl/zh-TW/bots/notify?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-TW_notify)
+
+只有點選「我很安全」才會重設所有已啟用的倒數計時。逾時後，每則訊息只傳給選定的收件人一次。 — 確認後開始計時。傳送中的訊息無法撤回。
+
+[操作指南](https://krgbot.com/intl/zh-TW/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=zh-TW_notify_steps)
 
 ## 開始使用
 
