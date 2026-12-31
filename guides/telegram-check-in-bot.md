@@ -4,6 +4,10 @@
 
 [查看通知机器人](https://krgbot.com/bots/notify?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=notify_intro) · [分步操作](https://krgbot.com/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=notify_steps) · [返回选型表](../README.md)
 
+## 可以免费创建吗？
+
+每个账号有一个通知机器人的免费名额，免费版带平台广告。已有实例可以从「我的机器人」进入。需要再创建一台时，先查看[通知机器人套餐与免费名额](https://krgbot.com/bots/notify/plans?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=notify_plans)，可用套餐和价格以创建时的确认页为准。
+
 ## 第一次设置
 
 1. 在 [@KRGBOT](https://t.me/KRGBOT) 创建通知机器人，或在「我的机器人」找到已有实例。私聊自己的机器人并发送 `/start`。
