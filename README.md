@@ -8,6 +8,10 @@
 
 用 Telegram 和网页后台就能搭建自己的机器人，无需编程。比如，让客服在群里回复客户私聊，让新成员通过验证后再发言，或让店铺自动交付数字商品。
 
+**先试一个场景**　[双向客服](https://t.me/KRGBOT?start=create_twoway--github) · [入群验证](https://t.me/KRGBOT?start=create_community--github) · [报平安提醒](https://t.me/KRGBOT?start=create_notify--github)
+
+打开 Telegram 后点「开始」，核对机器人类型和套餐再确认。[创建后用这四组测试检查效果](guides/telegram-bot-first-test.md)
+
 **按需求直达**　[免费创建机器人](https://krgbot.com/tutorials/telegram-bot-free?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=quick_create) · [客服收不到私聊](guides/telegram-customer-service-bot.md) · [拦截群广告](guides/telegram-group-moderation-bot.md) · [检查发卡库存](guides/telegram-digital-delivery-bot.md) · [设置报平安倒计时](guides/telegram-check-in-bot.md)
 
 **[下载 Telegram 机器人操作速查手册（PDF，10 页）](https://github.com/mbotj/krgbot-telegram-bot-guides/releases/download/quickstart-zh-v1.0/KRG-BOT-Telegram-Quickstart-ZH.pdf)**　PDF 收录 9 款机器人，点击目录可跳到对应页面。通知机器人另有[在线教程](guides/telegram-check-in-bot.md)。
@@ -42,18 +46,18 @@
 
 点击机器人名称查看配置示例和检查方法。已有机器人可以直接打开对应的官网指南。
 
-| 机器人 | 适合做什么 | 详细步骤 |
-| --- | --- | --- |
-| [双向机器人](guides/telegram-customer-service-bot.md) | 多人客服、私聊转接、客服群引用回复 | [官网指南](https://krgbot.com/bots/twoway/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=customer-service) · [多语言手册](https://github.com/mbotj/telegram-two-way-bot-guide) |
-| [群管机器人](guides/telegram-group-moderation-bot.md) | 入群验证、防广告、反刷屏、群公告 | [官网指南](https://krgbot.com/bots/community/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-moderation) · [多语言手册](https://github.com/mbotj/telegram-group-moderation-bot-guide) |
-| [全能机器人](guides/telegram-all-in-one-bot.md) | 客服协作、群管理、团队记账、抽奖和频道运营 | [官网指南](https://krgbot.com/bots/support/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=all-in-one) · [多语言手册](https://github.com/mbotj/telegram-all-in-one-bot-guide) |
-| [记账机器人](guides/telegram-bookkeeping-bot.md) | 群记账、收支明细、按姓名查账、账单导出 | [官网指南](https://krgbot.com/bots/bookkeeping/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=bookkeeping) · [多语言手册](https://github.com/mbotj/telegram-bookkeeping-bot-guide) |
-| [供需机器人](guides/telegram-listings-bot.md) | 供需信息发布、自助投稿、审核、频道投递 | [官网指南](https://krgbot.com/bots/supply/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=listings) · [多语言手册](https://github.com/mbotj/telegram-supply-bot-guide) |
-| [专群机器人](guides/telegram-business-groups-bot.md) | 业务组、专群改名、地址图片、人员分工 | [官网指南](https://krgbot.com/yiitd/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=business-groups) · [多语言手册](https://github.com/mbotj/telegram-dedicated-group-bot-guide) |
-| [报备机器人](guides/telegram-order-tracking-bot.md) | 订单报备、群额度、双方确认和进度跟踪 | [官网指南](https://krgbot.com/bots/filing/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=order-tracking) · [多语言手册](https://github.com/mbotj/telegram-filing-bot-guide) |
-| [验群机器人](guides/telegram-group-verification-bot.md) | 群资料核验、认证卡片、官方联系方式、欢迎预设 | [官网指南](https://krgbot.com/bots/groupguard/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-verification) · [多语言手册](https://github.com/mbotj/telegram-group-verification-bot-guide) |
-| [发卡机器人](guides/telegram-digital-delivery-bot.md) | 自动发卡、数字商品、库存管理、订单交付 | [官网指南](https://krgbot.com/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=digital-delivery) · [多语言手册](https://github.com/mbotj/telegram-card-shop-bot-guide) |
-| [通知机器人](guides/telegram-check-in-bot.md) | 邀请亲友接收消息、手动报平安、超时发送通知 | [官网指南](https://krgbot.com/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=notify) · [倒计时示例](guides/telegram-check-in-bot.md#什么时候会发出通知) |
+| 机器人 | 适合做什么 | 详细步骤 | Telegram |
+| --- | --- | --- | --- |
+| [双向机器人](guides/telegram-customer-service-bot.md) | 多人客服、私聊转接、客服群引用回复 | [官网指南](https://krgbot.com/bots/twoway/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=customer-service) · [多语言手册](https://github.com/mbotj/telegram-two-way-bot-guide) | [创建](https://t.me/KRGBOT?start=create_twoway--github) |
+| [群管机器人](guides/telegram-group-moderation-bot.md) | 入群验证、防广告、反刷屏、群公告 | [官网指南](https://krgbot.com/bots/community/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-moderation) · [多语言手册](https://github.com/mbotj/telegram-group-moderation-bot-guide) | [创建](https://t.me/KRGBOT?start=create_community--github) |
+| [全能机器人](guides/telegram-all-in-one-bot.md) | 客服协作、群管理、团队记账、抽奖和频道运营 | [官网指南](https://krgbot.com/bots/support/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=all-in-one) · [多语言手册](https://github.com/mbotj/telegram-all-in-one-bot-guide) | [创建](https://t.me/KRGBOT?start=create_support--github) |
+| [记账机器人](guides/telegram-bookkeeping-bot.md) | 群记账、收支明细、按姓名查账、账单导出 | [官网指南](https://krgbot.com/bots/bookkeeping/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=bookkeeping) · [多语言手册](https://github.com/mbotj/telegram-bookkeeping-bot-guide) | [创建](https://t.me/KRGBOT?start=create_bookkeeping--github) |
+| [供需机器人](guides/telegram-listings-bot.md) | 供需信息发布、自助投稿、审核、频道投递 | [官网指南](https://krgbot.com/bots/supply/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=listings) · [多语言手册](https://github.com/mbotj/telegram-supply-bot-guide) | [创建](https://t.me/KRGBOT?start=create_supply--github) |
+| [专群机器人](guides/telegram-business-groups-bot.md) | 业务组、专群改名、地址图片、人员分工 | [官网指南](https://krgbot.com/yiitd/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=business-groups) · [多语言手册](https://github.com/mbotj/telegram-dedicated-group-bot-guide) | [创建](https://t.me/KRGBOT?start=create_yiitd--github) |
+| [报备机器人](guides/telegram-order-tracking-bot.md) | 订单报备、群额度、双方确认和进度跟踪 | [官网指南](https://krgbot.com/bots/filing/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=order-tracking) · [多语言手册](https://github.com/mbotj/telegram-filing-bot-guide) | [创建](https://t.me/KRGBOT?start=create_filing--github) |
+| [验群机器人](guides/telegram-group-verification-bot.md) | 群资料核验、认证卡片、官方联系方式、欢迎预设 | [官网指南](https://krgbot.com/bots/groupguard/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=group-verification) · [多语言手册](https://github.com/mbotj/telegram-group-verification-bot-guide) | [创建](https://t.me/KRGBOT?start=create_groupguard--github) |
+| [发卡机器人](guides/telegram-digital-delivery-bot.md) | 自动发卡、数字商品、库存管理、订单交付 | [官网指南](https://krgbot.com/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=digital-delivery) · [多语言手册](https://github.com/mbotj/telegram-card-shop-bot-guide) | [创建](https://t.me/KRGBOT?start=create_card_shop--github) |
+| [通知机器人](guides/telegram-check-in-bot.md) | 邀请亲友接收消息、手动报平安、超时发送通知 | [官网指南](https://krgbot.com/bots/notify/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=notify) · [倒计时示例](guides/telegram-check-in-bot.md#什么时候会发出通知) | [创建](https://t.me/KRGBOT?start=create_notify--github) |
 
 **群管和验群怎么选？** 要拦截广告、验证新人，选群管。要让成员核对群名、图片和官方联系方式，选验群。
 
