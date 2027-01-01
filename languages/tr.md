@@ -2,7 +2,7 @@
 
 [简体中文](../README.md) · [繁體中文（香港）](../languages/zh-HK.md) · [繁體中文（台灣）](../languages/zh-TW.md) · [English](../README.en.md) · [Русский](../languages/ru.md) · [Tiếng Việt](../languages/vi.md) · [ไทย](../languages/th.md) · [Bahasa Indonesia](../languages/id.md) · [日本語](../languages/ja.md) · [한국어](../languages/ko.md) · [Español](../languages/es.md) · [Français](../languages/fr.md) · [Português](../languages/pt.md) · **Türkçe** · [العربية](../languages/ar.md) · [हिन्दी](../languages/hi.md)
 
-[KRG BOT](https://krgbot.com/intl/tr?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_home_product) · [Bot oluştur](https://t.me/KRGBOT)
+[KRG BOT](https://krgbot.com/intl/tr?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=tr_home_product) · [Bot oluştur](https://t.me/KRGBOT?start=ref_github)
 
 Destek mesajlarını yönetin, üyeleri doğrulayın, hesap tutun ve otomatik kod gönderin.
 

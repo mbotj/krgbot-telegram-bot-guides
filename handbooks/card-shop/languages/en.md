@@ -4,7 +4,7 @@
 
 Buyers can top up their shop balance and place orders in a private Telegram chat.
 
-[Product page](https://krgbot.com/intl/en/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_en) · [User guide](https://krgbot.com/intl/en/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=en_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [All bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.en.md)
+[Product page](https://krgbot.com/intl/en/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_en) · [User guide](https://krgbot.com/intl/en/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=en_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [All bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.en.md)
 
 ## Features
 

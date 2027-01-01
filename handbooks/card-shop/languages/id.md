@@ -4,7 +4,7 @@
 
 Anda dapat mengisi saldo toko dan memesan lewat obrolan pribadi di Telegram.
 
-[Halaman produk](https://krgbot.com/intl/id/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_id) · [Panduan penggunaan](https://krgbot.com/intl/id/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=id_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
+[Halaman produk](https://krgbot.com/intl/id/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_id) · [Panduan penggunaan](https://krgbot.com/intl/id/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=id_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
 
 ## Fitur
 

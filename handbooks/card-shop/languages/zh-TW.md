@@ -4,7 +4,7 @@
 
 買家在 Telegram 私訊商店機器人，儲值後使用商店餘額下單。
 
-[產品網頁](https://krgbot.com/intl/zh-TW/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_zh-TW) · [操作指南](https://krgbot.com/intl/zh-TW/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=zh-TW_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [機器人總覽](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-TW.md)
+[產品網頁](https://krgbot.com/intl/zh-TW/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_zh-TW) · [操作指南](https://krgbot.com/intl/zh-TW/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=zh-TW_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [機器人總覽](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-TW.md)
 
 ## 功能介紹
 

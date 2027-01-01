@@ -4,7 +4,7 @@
 
 В личном чате Telegram можно пополнить баланс магазина и оформить заказ.
 
-[Страница продукта](https://krgbot.com/intl/ru/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_ru) · [Руководство](https://krgbot.com/intl/ru/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=ru_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [Все боты](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ru.md)
+[Страница продукта](https://krgbot.com/intl/ru/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_ru) · [Руководство](https://krgbot.com/intl/ru/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=ru_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Все боты](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ru.md)
 
 ## Возможности
 

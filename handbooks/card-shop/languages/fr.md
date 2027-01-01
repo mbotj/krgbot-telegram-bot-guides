@@ -4,7 +4,7 @@
 
 Dans une conversation privée sur Telegram, rechargez votre solde boutique et passez commande.
 
-[Page du produit](https://krgbot.com/intl/fr/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_fr) · [Guide d’utilisation](https://krgbot.com/intl/fr/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=fr_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [Tous les bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/fr.md)
+[Page du produit](https://krgbot.com/intl/fr/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_fr) · [Guide d’utilisation](https://krgbot.com/intl/fr/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=fr_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tous les bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/fr.md)
 
 ## Fonctionnalités
 

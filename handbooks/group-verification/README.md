@@ -4,7 +4,7 @@
 
 在 Telegram 与独立 Web 工作台管理群权限、关键词、欢迎消息、共享预设及上下课，按所有者和授权管理员范围操作。
 
-[产品官网](https://krgbot.com/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+[产品官网](https://krgbot.com/bots/groupguard?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=groupguard_zh-CN) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
 
 ## 群成员看到的资料和后台不一致
 

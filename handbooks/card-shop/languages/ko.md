@@ -4,7 +4,7 @@
 
 Telegram 개인 채팅에서 상점 잔액을 충전하고 주문할 수 있습니다.
 
-[제품 페이지](https://krgbot.com/intl/ko/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_ko) · [사용 가이드](https://krgbot.com/intl/ko/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=ko_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
+[제품 페이지](https://krgbot.com/intl/ko/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_ko) · [사용 가이드](https://krgbot.com/intl/ko/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=ko_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
 
 ## 주요 기능
 

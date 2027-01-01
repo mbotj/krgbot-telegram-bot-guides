@@ -4,7 +4,7 @@
 
 Bạn có thể nạp tiền vào số dư cửa hàng và đặt hàng qua tin nhắn riêng trên Telegram.
 
-[Trang sản phẩm](https://krgbot.com/intl/vi/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_vi) · [Hướng dẫn sử dụng](https://krgbot.com/intl/vi/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=vi_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [Tất cả bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/vi.md)
+[Trang sản phẩm](https://krgbot.com/intl/vi/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_vi) · [Hướng dẫn sử dụng](https://krgbot.com/intl/vi/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=vi_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tất cả bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/vi.md)
 
 ## Tính năng
 

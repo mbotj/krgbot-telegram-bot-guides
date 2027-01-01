@@ -4,7 +4,7 @@
 
 通过 Telegram 展示商品，在网页商家后台管理分类、卡密库存、订单、发货和店铺余额。
 
-[产品官网](https://krgbot.com/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+[产品官网](https://krgbot.com/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_zh-CN) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
 
 ## 买家需要登录商家后台吗？
 

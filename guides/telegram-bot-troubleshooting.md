@@ -2,7 +2,7 @@
 
 先判断消息停在哪一步。用普通测试账号私聊**自己创建的机器人**，发送 `/start`，再发一条不含个人信息的短消息。记下发送时间、聊天位置和收到的回复。
 
-- **私聊没有启动菜单**　打开 [@KRGBOT](https://t.me/KRGBOT) 的「我的机器人」，核对用户名和运行状态。若显示待启动，先查看页面提示。[检查机器人为什么不回复](https://krgbot.com/tutorials/telegram-bot-not-responding)
+- **私聊没有启动菜单**　打开 [@KRGBOT](https://t.me/KRGBOT?start=ref_github) 的「我的机器人」，核对用户名和运行状态。若显示待启动，先查看页面提示。[检查机器人为什么不回复](https://krgbot.com/tutorials/telegram-bot-not-responding)
 - **有菜单，但客服没收到咨询**　先看下方的双向机器人测试。启动消息和普通咨询要分开验证。
 - **只有群内操作无效**　核对群 ID、操作人的角色，以及机器人执行该操作所需的权限。测试规则请用单独的测试群。
 

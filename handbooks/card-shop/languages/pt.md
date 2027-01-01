@@ -4,7 +4,7 @@
 
 No chat privado do Telegram, você pode recarregar o saldo da loja e fazer pedidos.
 
-[Página do produto](https://krgbot.com/intl/pt/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_pt) · [Guia de utilização](https://krgbot.com/intl/pt/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=pt_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [Todos os bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/pt.md)
+[Página do produto](https://krgbot.com/intl/pt/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_pt) · [Guia de utilização](https://krgbot.com/intl/pt/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=pt_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Todos os bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/pt.md)
 
 ## Funcionalidades
 

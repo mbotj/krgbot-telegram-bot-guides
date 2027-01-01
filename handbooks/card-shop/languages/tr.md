@@ -4,7 +4,7 @@
 
 Telegram özel sohbetinde mağaza bakiyenizi yükleyebilir ve sipariş verebilirsiniz.
 
-[Ürün sayfası](https://krgbot.com/intl/tr/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_tr) · [Kullanım kılavuzu](https://krgbot.com/intl/tr/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=tr_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [Tüm botlar](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/tr.md)
+[Ürün sayfası](https://krgbot.com/intl/tr/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_tr) · [Kullanım kılavuzu](https://krgbot.com/intl/tr/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=tr_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tüm botlar](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/tr.md)
 
 ## Özellikler
 

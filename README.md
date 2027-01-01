@@ -4,7 +4,7 @@
 
 **简体中文** · [繁體中文（香港）](languages/zh-HK.md) · [繁體中文（台灣）](languages/zh-TW.md) · [English](README.en.md) · [Русский](languages/ru.md) · [Tiếng Việt](languages/vi.md) · [ไทย](languages/th.md) · [Bahasa Indonesia](languages/id.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [Português](languages/pt.md) · [Türkçe](languages/tr.md) · [العربية](languages/ar.md) · [हिन्दी](languages/hi.md)
 
-[English guide](README.en.md) · [访问官网](https://krgbot.com/?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=home) · [在 Telegram 创建机器人](https://t.me/KRGBOT) · [查看套餐价格](https://krgbot.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=pricing)
+[English guide](README.en.md) · [访问官网](https://krgbot.com/?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=home) · [在 Telegram 创建机器人](https://t.me/KRGBOT?start=ref_github) · [查看套餐价格](https://krgbot.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=krg_guides&utm_content=pricing)
 
 用 Telegram 和网页后台就能搭建自己的机器人，无需编程。比如，让客服在群里回复客户私聊，让新成员通过验证后再发言，或让店铺自动交付数字商品。
 
@@ -67,7 +67,7 @@
 
 ## 第一次免费创建 Telegram 机器人
 
-1. 打开 [@KRGBOT](https://t.me/KRGBOT)，发送 `/start`，点「创建机器人」并选择类型。
+1. 打开 [@KRGBOT](https://t.me/KRGBOT?start=ref_github)，发送 `/start`，点「创建机器人」并选择类型。
 2. 查看该类型的免费名额和套餐说明。有名额时选择「免费套餐」，按提示进入 Telegram 原生创建。
 3. 填写显示名称和唯一用户名。例如，显示名称可以是「小店客服」，用户名在 `bot` 前填自己的前缀。
 4. 回到「我的机器人」核对用户名和运行状态，用另一个账号发送 `/start`，再按上表中的示例测试具体功能。

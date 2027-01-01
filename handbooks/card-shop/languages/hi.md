@@ -4,7 +4,7 @@
 
 Telegram की निजी चैट में आप स्टोर का बैलेंस बढ़ा सकते हैं और ऑर्डर कर सकते हैं।
 
-[उत्पाद पृष्ठ](https://krgbot.com/intl/hi/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_hi) · [उपयोग गाइड](https://krgbot.com/intl/hi/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=hi_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT) · [सभी बॉट](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/hi.md)
+[उत्पाद पृष्ठ](https://krgbot.com/intl/hi/bots/card_shop?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=card_shop_hi) · [उपयोग गाइड](https://krgbot.com/intl/hi/bots/card_shop/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=hi_checkout#shop-checkout) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [सभी बॉट](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/hi.md)
 
 ## सुविधाएँ
 
