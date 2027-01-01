@@ -20,6 +20,8 @@
 
 **下载 Excel 模板**　[专群交接台账](https://github.com/mbotj/krg-bot-dedicated-handover/releases/tag/v1.0.0) · [群管规则测试集](https://github.com/mbotj/krg-bot-moderation-test-cases/releases/tag/v1.0.0) · [客服排班表](https://github.com/mbotj/krg-bot-support-roster/releases/tag/v1.0.0) · [发卡库存核对表](https://github.com/mbotj/krg-bot-card-inventory/releases/tag/v1.0.0)
 
+[按产品查看配置步骤](flowkit/guides.md)
+
 ## 供需机器人和专群机器人怎么选？
 
 看你想把什么交给机器人处理。**一条稿件要发到多个频道**，选供需机器人。**一套设置要给多个群使用**，选专群机器人。
@@ -90,6 +92,3 @@
 > 请勿在 GitHub、群聊或求助截图中公开机器人 Token、管理密钥、客户信息或商品卡密。本仓库只提供 KRG BOT 产品使用文档。
 
 [官方频道](https://t.me/KrgNova) · [官方群组](https://t.me/KRGClub) · [商务合作](https://t.me/duyuesheng)
-
-
-[星轨精选 · 使用指南](flowkit/guides.md)

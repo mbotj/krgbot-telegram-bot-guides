@@ -24,4 +24,4 @@
 
 Verify group details and display official contacts. Compare the displayed group card with the registered group ID and contact details. For new-member challenges, choose the Group Moderation Bot instead.
 
-[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/)
+[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/?utm_source=github&utm_medium=referral&utm_campaign=krgbot_guide)

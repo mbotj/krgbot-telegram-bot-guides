@@ -37,4 +37,4 @@
 
 Combine support, moderation, ledgers and channel posts. Enable one module at a time. Give a teammate access to support, verify a test reply and check their role before adding channel or ledger duties.
 
-[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/)
+[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/?utm_source=github&utm_medium=referral&utm_campaign=krgbot_guide)

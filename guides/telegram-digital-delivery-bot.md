@@ -24,4 +24,4 @@
 
 Manage a storefront and deliver digital goods. Compare the storefront with the merchant dashboard from a buyer account. Check stock, price and delivery method. Previewing an item does not test payment or delivery.
 
-[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/)
+[All bot guides in English](../README.en.md) · [KRG BOT](https://krgbot.com/?utm_source=github&utm_medium=referral&utm_campaign=krgbot_guide)
